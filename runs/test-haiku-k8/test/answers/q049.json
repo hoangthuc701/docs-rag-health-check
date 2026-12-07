@@ -1,0 +1,24 @@
+{
+  "text": "When a new transaction is dated before the Lock Tax Return date, its tax values are moved to the next open tax period [1]. This keeps closed reports from changing after their period is closed [1]. Corrections to customer invoices or vendor bills for a posted period should also be recorded in the following period [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/tax_returns#tax-return-lock-date",
+    "accounting/reporting/tax_returns#review"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/tax_returns#tax-return-lock-date",
+    "accounting/reporting/tax_returns#review",
+    "accounting/reporting/tax_returns#submit",
+    "accounting/reporting/tax_returns#vat-report",
+    "accounting/reporting/tax_returns#pay",
+    "accounting/reporting/tax_returns#tax-return",
+    "accounting/reporting/tax_returns",
+    "accounting/reporting/tax_returns#advance-tax-payments"
+  ],
+  "input_tokens": 4295,
+  "output_tokens": 206,
+  "latency_s": 2.608,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

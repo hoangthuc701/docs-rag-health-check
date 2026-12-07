@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that the tax values of a transaction dated before the Lock Tax Return date are moved to the next open tax period, matching the reference, and the cited excerpt [1] directly supports this; the extra point about corrections in [2] is also supported by the excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1841,
+  "output_tokens": 110
+}

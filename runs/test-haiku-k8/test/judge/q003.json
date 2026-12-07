@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer identifies the Reject button and that the payment status becomes Rejected, matching the reference, and the extra detail about the bill no longer being marked Paid is stated in excerpt [7].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 988,
+  "output_tokens": 88
+}

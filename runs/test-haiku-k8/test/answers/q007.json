@@ -1,0 +1,23 @@
+{
+  "text": "Your other rates are probably inactive. The fiscal localization package creates inactive taxes for most sales tax rates, and only the main rate is active by default [2]. To find them, go to Accounting > Configuration > Taxes [2]. Click the toggle in the Active column to activate a tax [2]. The excerpts don't mention a 6% rate specifically, so I can't confirm it is in your localization package.",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes#activate-pre-configured-taxes"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/B2B_B2C#setting-the-b2c-fiscal-position",
+    "accounting/taxes#activate-pre-configured-taxes",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2",
+    "accounting/reporting/tax_returns#vat-report",
+    "accounting/taxes#eu-intra-community-distance-selling",
+    "accounting/customer_invoices/cash_discounts#tax-reductions",
+    "accounting/reporting/tax_returns#tax-return",
+    "accounting/reporting/tax_returns#submit"
+  ],
+  "input_tokens": 3887,
+  "output_tokens": 293,
+  "latency_s": 21.63,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

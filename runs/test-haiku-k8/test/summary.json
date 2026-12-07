@@ -1,0 +1,384 @@
+{
+  "split": "test",
+  "run": "test-haiku-k8",
+  "k": 8,
+  "table": {
+    "retrieval": "hybrid",
+    "questions": "30 (24 answerable, 6 unanswerable)",
+    "recall@8": "93.8%",
+    "recall@8 single": "100.0%",
+    "recall@8 multi": "75.0%",
+    "refused when docs have no answer": "100.0%",
+    "refused although docs answer it": "0.0%",
+    "answers citing >=1 gold section": "100.0%",
+    "citations that point to gold": "73.7%",
+    "answer correct (judge)": "83.3%",
+    "answer correct or partial": "100.0%",
+    "answers with unsupported claims": "0.0%",
+    "model": "occ/claude-haiku-5-5",
+    "latency p50": "2.83 s",
+    "tokens per question (in/out)": "3697 / 226",
+    "$ per 1k questions": "$0.48"
+  },
+  "per_question": [
+    {
+      "id": "q003",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q007",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "partial",
+      "unsupported": false,
+      "failures": [
+        "answer_partial"
+      ]
+    },
+    {
+      "id": "q008",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q009",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q014",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "unsupported": null,
+      "failures": []
+    },
+    {
+      "id": "q018",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "partial",
+      "unsupported": false,
+      "failures": [
+        "retrieval_miss",
+        "citation_off_gold",
+        "answer_partial"
+      ]
+    },
+    {
+      "id": "q019",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q022",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "partial",
+      "unsupported": false,
+      "failures": [
+        "retrieval_miss",
+        "citation_off_gold",
+        "answer_partial"
+      ]
+    },
+    {
+      "id": "q024",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q037",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q039",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "unsupported": null,
+      "failures": []
+    },
+    {
+      "id": "q042",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q044",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q047",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "partial",
+      "unsupported": false,
+      "failures": [
+        "retrieval_miss",
+        "answer_partial"
+      ]
+    },
+    {
+      "id": "q048",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 3,
+      "cited_ok": 2,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q049",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q050",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 3,
+      "cited_ok": 2,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q051",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "unsupported": null,
+      "failures": []
+    },
+    {
+      "id": "q053",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 2,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q054",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 3,
+      "cited_ok": 2,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q055",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "unsupported": null,
+      "failures": []
+    },
+    {
+      "id": "q057",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q058",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "unsupported": null,
+      "failures": []
+    },
+    {
+      "id": "q062",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q067",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q068",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q076",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q083",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
+    },
+    {
+      "id": "q085",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q087",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "unsupported": null,
+      "failures": []
+    }
+  ]
+}

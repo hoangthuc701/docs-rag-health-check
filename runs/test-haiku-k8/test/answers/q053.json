@@ -1,0 +1,24 @@
+{
+  "text": "It depends on your country. Some countries mandate cash basis accounting, and the fiscal localization package then turns the option on by default [1].\n\nOtherwise, go to Accounting > Configuration > Settings and, under the Taxes section, enable Cash Basis [3]. Then define the Tax Cash Basis Journal [3]. Finally, set the Tax Exigibility to Based on Payment on each tax you want on a cash basis [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes#cash-basis",
+    "accounting/taxes/cash_basis#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes#cash-basis",
+    "accounting/taxes/cash_basis",
+    "accounting/taxes/cash_basis#configuration",
+    "accounting/taxes/cash_basis#cash-basis-reporting",
+    "accounting/taxes/cash_basis#impact-of-cash-basis-taxes-on-accounting",
+    "accounting#accrual-and-cash-basis",
+    "accounting/taxes/tax_computation#base-affected-by-preceding-taxes",
+    "accounting/customer_invoices/cash_discounts#cash-discount-gain-loss-accounts"
+  ],
+  "input_tokens": 2848,
+  "output_tokens": 422,
+  "latency_s": 3.169,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

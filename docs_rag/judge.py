@@ -56,12 +56,13 @@ def parse(text: str) -> dict:
     """JSON object in the reply; raises if the verdict is missing or unknown.
 
     Falls back to reading the three fields one by one, because the model sometimes
-    writes valid fields and then trailing junk (seen: `..."reason": "...", "}"}`)."""
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m:
+    writes valid fields and then trailing junk (seen: `..."reason": "...", "}"}`) or drops
+    the closing brace. A missing or unknown verdict still raises: nothing is guessed."""
+    start = text.find("{")
+    if start < 0:
         raise ValueError(f"no JSON in judge reply: {text[:200]!r}")
     try:
-        data = json.loads(m.group(0))
+        data = json.loads(text[start:text.rfind("}") + 1])
     except json.JSONDecodeError:
         field = lambda pat: (re.search(pat, text) or [None, ""])[1]  # noqa: E731
         reason = field(r'"reason"\s*:\s*"((?:[^"\\]|\\.)*)"')

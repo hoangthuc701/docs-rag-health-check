@@ -1,0 +1,23 @@
+{
+  "text": "The exclamation triangle icon indicates a change in quantity between the vendor bill and the purchase order [1]. A downward arrow means the vendor bill price is lower than the purchase order price, and an upward arrow means the vendor bill price is higher [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills#matching-to-an-existing-po"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills#matching-to-an-existing-po",
+    "accounting/vendor_bills#purchase-order-matching",
+    "accounting/vendor_bills#processing-without-a-pre-existing-po",
+    "accounting/vendor_bills/invoice_digitization#purchase-order-matching",
+    "accounting/payments#for-a-single-invoice-or-bill",
+    "accounting/payments#for-multiple-invoices-or-bills",
+    "accounting/bank/reconciliation#reconcile-transactions",
+    "accounting/payments#payments-matching"
+  ],
+  "input_tokens": 3174,
+  "output_tokens": 165,
+  "latency_s": 2.36,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

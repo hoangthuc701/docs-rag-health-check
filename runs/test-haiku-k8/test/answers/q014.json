@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/payments/pay_checks#configuration",
+    "accounting/payments/pay_checks#pay-a-vendor-bill",
+    "accounting/payments#checks",
+    "accounting/payments/pay_checks",
+    "accounting/get_started/cheat_sheet#checks-handling",
+    "accounting/reporting/tax_returns#review",
+    "accounting/payments/batch",
+    "accounting/bank/reconciliation_models#configuration"
+  ],
+  "input_tokens": 4509,
+  "output_tokens": 13,
+  "latency_s": 17.264,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

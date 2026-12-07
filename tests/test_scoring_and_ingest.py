@@ -53,6 +53,7 @@ def test_judge_parse_and_failure_labels():
     assert v == {"verdict": "partial", "unsupported": True, "reason": "misses X"}
     junk = '{"verdict": "correct", "unsupported": false, "reason": "lists (A, B) \\"ok\\".", "}"}'
     assert judge_parse(junk) == {"verdict": "correct", "unsupported": False, "reason": 'lists (A, B) "ok".'}
+    assert judge_parse('{"verdict": "wrong", "unsupported": false, "reason": "cut off')["verdict"] == "wrong"
     with pytest.raises(ValueError):
         judge_parse('{"verdict": "fine"}')
     o = score(q(), ["a"], {"refused": False, "cited_ids": ["a"]})

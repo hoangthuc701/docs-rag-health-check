@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer covers the fiscal localization default for mandated countries and the manual path (Accounting > Configuration > Settings, Taxes section, enable Cash Basis, define Tax Cash Basis Journal), all supported by cited excerpts [1] and [3].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1218,
+  "output_tokens": 112
+}

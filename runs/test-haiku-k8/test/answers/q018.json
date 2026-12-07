@@ -1,0 +1,24 @@
+{
+  "text": "Set both in the **Accounting Periods** window, opened from the Tax Returns journal on the Accounting dashboard. There, fill in the **Fiscal Year End** and update the **Periodicity** if needed [1]. Your July-June year is 12 months, so you can also set its end date in Accounting > Configuration > Settings under Fiscal Periods, in the **Last Day** field [4]. Enable Fiscal Years only if the period lasts more or less than 12 months [4].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/tax_returns#tax-returns-journal",
+    "accounting/reporting/year_end#fiscal-years"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/tax_returns#tax-returns-journal",
+    "accounting/reporting/tax_returns#vat-report",
+    "accounting/reporting/tax_returns",
+    "accounting/reporting/year_end#fiscal-years",
+    "accounting/taxes/avalara#avatax-accounts",
+    "accounting/reporting/intrastat#partner-configuration",
+    "accounting/reporting/year_end#lock-everything-date",
+    "accounting/taxes/fiscal_positions#automatic-application"
+  ],
+  "input_tokens": 2727,
+  "output_tokens": 711,
+  "latency_s": 6.295,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

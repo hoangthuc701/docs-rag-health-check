@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact from the reference—setting the main bank account as the outstanding account on the bank journal's payment method causes full payment to move the invoice directly to Paid—and this is directly supported by the Tip in excerpt [1]; the added note about 'In payment' status is also backed by the excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1550,
+  "output_tokens": 125
+}

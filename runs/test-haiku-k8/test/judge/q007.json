@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer gives the key facts (most rates are inactive, only main rate active, navigate to Accounting > Configuration > Taxes and toggle Active column), all supported by excerpt [2], but it hedges about whether the 6% rate exists in the localization, which the reference does not hedge on.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 801,
+  "output_tokens": 124
+}

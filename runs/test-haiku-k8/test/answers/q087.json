@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/get_started/avg_price_valuation#in-odoo-2",
+    "accounting/vendor_bills#automatically",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/reporting/budget#analytic-budgets",
+    "accounting/reporting/budget#check-an-analytic-budget",
+    "accounting/taxes/avalara/avatax_use#automatic-triggers",
+    "accounting/vendor_bills/invoice_digitization#purchase-order-matching",
+    "accounting/payments/follow_up"
+  ],
+  "input_tokens": 3279,
+  "output_tokens": 13,
+  "latency_s": 1.263,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

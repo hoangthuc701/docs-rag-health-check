@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that only PDF and XML are processed via a journal email alias and that JPEG files must go through an email alias in the Documents app, matching the reference and the cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1030,
+  "output_tokens": 83
+}

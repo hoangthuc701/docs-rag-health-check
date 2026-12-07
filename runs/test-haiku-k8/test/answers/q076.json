@@ -1,0 +1,23 @@
+{
+  "text": "Odoo gives a due date of **1 May**. For an invoice dated 28 March with these terms, it adds 5 days to reach 2 April, moves to the end of that month (30 April), then adds 1 day to get 1 May [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/payment_terms#end-of-the-month-buffer"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/payment_terms#end-of-the-month-buffer",
+    "accounting/customer_invoices/payment_terms#journal-entries",
+    "accounting/customer_invoices/payment_terms",
+    "accounting/bank/loans#loan-entries-mechanism",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/customer_invoices/deferred_revenues#generate-deferral-entries-on-validation",
+    "accounting/payments",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice"
+  ],
+  "input_tokens": 4371,
+  "output_tokens": 203,
+  "latency_s": 2.538,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

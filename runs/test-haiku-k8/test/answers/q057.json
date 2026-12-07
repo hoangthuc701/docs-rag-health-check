@@ -1,0 +1,23 @@
+{
+  "text": "Go to Accounting > Customers > Invoices, click into the search bar, and filter on Not Sent. [1]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices#sending-multiple-invoices"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices#sending-multiple-invoices",
+    "accounting/customer_invoices/electronic_invoicing#send-invoices",
+    "accounting/payments/follow_up",
+    "accounting/payments/follow_up#invoice-follow-ups",
+    "accounting/payments/follow_up#configuration",
+    "accounting/payments/follow_up#follow-ups-for-all-customers-due-for-action",
+    "accounting/customer_invoices/sequence#mass-resequencing-invoices",
+    "accounting/customer_invoices"
+  ],
+  "input_tokens": 3317,
+  "output_tokens": 39,
+  "latency_s": 1.564,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives tax 90.91, price without tax 909.09, total 1,000.00, matching the reference, and each claim is backed by the cited excerpts [3] and [6] and [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 2529,
+  "output_tokens": 88
+}

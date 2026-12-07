@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer contains the reference's key steps (Actions menu > Find Duplicate Transactions, select, Delete Selected) and all extra details match the cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1130,
+  "output_tokens": 81
+}

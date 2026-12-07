@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact from the reference (use a negative value in the After field) and its navigation steps and Example line check are supported by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1265,
+  "output_tokens": 73
+}

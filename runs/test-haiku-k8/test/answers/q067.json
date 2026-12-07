@@ -1,0 +1,23 @@
+{
+  "text": "Registering a full payment usually leaves the invoice in \"In payment\" until it is reconciled with a bank transaction [1]. If the main bank account is set as the outstanding account on the bank journal's payment method, registering the full payment moves the invoice directly to Paid without bank reconciliation [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments#registering-payments-from-an-invoice-or-bill"
+  ],
+  "retrieved_ids": [
+    "accounting/payments#registering-payments-from-an-invoice-or-bill",
+    "accounting/payments#registering-a-partial-payment",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments",
+    "accounting/vendor_bills#payment-and-reconciliation",
+    "accounting/payments#online-payments",
+    "accounting/customer_invoices/payment_terms",
+    "accounting/payments#reconciling-payments-with-bank-transactions",
+    "accounting/payments#registering-payments-not-tied-to-an-invoice-or-bill"
+  ],
+  "input_tokens": 4487,
+  "output_tokens": 219,
+  "latency_s": 2.127,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

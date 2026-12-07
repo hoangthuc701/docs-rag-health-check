@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that bank and cash journals lack the hash field, points to the Secure Entries wizard as an alternative that works across all journal types, and each claim is backed by the cited excerpts [2], [3], and [5].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 2175,
+  "output_tokens": 266
+}

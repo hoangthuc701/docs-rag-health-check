@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer covers the bulk resequencing steps correctly, but for the single-invoice case it omits the reference's key point that Accounting Firms mode makes the sequence editable on all documents, and instead says the docs don't describe it.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1762,
+  "output_tokens": 374
+}

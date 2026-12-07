@@ -1,0 +1,24 @@
+{
+  "text": "Odoo supports two cash rounding strategies. The first is adding a rounding line to the invoice, which requires defining the account that records the cash roundings [1]. The second is modifying the tax amount, so the rounding is applied in the taxes section [1]. On a draft invoice, you choose the Cash Rounding Method under Other Info > Accounting Information [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/cash_rounding#configuration",
+    "accounting/customer_invoices/cash_rounding#apply-roundings"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/cash_rounding#configuration",
+    "accounting/customer_invoices/cash_rounding#apply-roundings",
+    "accounting/customer_invoices/cash_rounding",
+    "accounting/customer_invoices/cash_discounts",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice",
+    "accounting/taxes#cash-basis",
+    "accounting/customer_invoices/cash_discounts#payment-reconciliation",
+    "accounting/taxes/cash_basis"
+  ],
+  "input_tokens": 1956,
+  "output_tokens": 232,
+  "latency_s": 2.174,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,25 @@
+{
+  "text": "You're right: bank and cash journals do not have the Secure Posted Entries with Hash field [5]. That option is only available on sales, purchase, or miscellaneous journals [2].\nAs an alternative, the Secure Entries Wizard can secure all journal entries, in all journals, up to a selected date, and it works regardless of journal type [3]. To open it, activate developer mode and go to Accounting > Accounting, then click Secure Entries [3]. After securing, the entries can no longer be edited [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/journals",
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash",
+    "accounting/reporting/data_inalterability#secure-entries-wizard"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/data_inalterability#inalterability-features",
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash",
+    "accounting/reporting/data_inalterability#secure-entries-wizard",
+    "accounting/reporting/data_inalterability",
+    "accounting/get_started/journals",
+    "accounting/get_started/chart_of_accounts#allow-reconciliation",
+    "accounting/reporting/data_inalterability#report-download",
+    "accounting/get_started/journals#configuration"
+  ],
+  "input_tokens": 3522,
+  "output_tokens": 339,
+  "latency_s": 2.559,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

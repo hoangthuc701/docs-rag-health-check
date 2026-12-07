@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly confirms CODA support and that it is auto-mapped per the excerpt, but it fails to state that bank journals have a Split Transactions option for collective payments, saying the docs don't cover it instead.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1058,
+  "output_tokens": 97
+}

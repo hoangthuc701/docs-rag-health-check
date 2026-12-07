@@ -1,0 +1,23 @@
+{
+  "text": "In the check payment's options after printing, click **Reject**. This sets the payment status to Rejected, and the related bill is no longer marked as Paid [7].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/pay_checks#pay-a-vendor-bill"
+  ],
+  "retrieved_ids": [
+    "accounting/payments#checks",
+    "accounting/payments/follow_up",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice",
+    "accounting/taxes/vat_verification#vies-vat-number-verification",
+    "accounting/payments/batch",
+    "accounting/bank/transactions#statements",
+    "accounting/payments/pay_checks#pay-a-vendor-bill",
+    "accounting/reporting/tax_returns#pay"
+  ],
+  "input_tokens": 3436,
+  "output_tokens": 169,
+  "latency_s": 18.036,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

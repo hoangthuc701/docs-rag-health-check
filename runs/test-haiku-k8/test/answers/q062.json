@@ -1,0 +1,23 @@
+{
+  "text": "Yes, the document must not contain more than 8 physical pages [1]. The paper format must also be A4, with margins of at least 5 mm on all sides [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/snailmail#sending-invoices-by-post"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/snailmail#sending-invoices-by-post",
+    "accounting/customer_invoices#invoice-sending",
+    "accounting/customer_invoices#sending-multiple-invoices",
+    "accounting/vendor_bills#send-a-self-bill",
+    "accounting/customer_invoices/electronic_invoicing#send-invoices",
+    "accounting/customer_invoices/terms_conditions#configuration",
+    "accounting/customer_invoices",
+    "accounting/vendor_bills#automatically"
+  ],
+  "input_tokens": 3294,
+  "output_tokens": 53,
+  "latency_s": 1.375,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,23 @@
+{
+  "text": "EPC QR codes are available for companies in several European countries, such as Austria, Belgium, Finland, Germany, and the Netherlands [1]. The documentation lists these as examples, so it does not give a complete list [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/epc_qr_code"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/epc_qr_code",
+    "accounting/customer_invoices/epc_qr_code#issue-invoices-with-epc-qr-codes",
+    "accounting/customer_invoices/epc_qr_code#configuration",
+    "accounting/customer_invoices/electronic_invoicing/saudi_arabia#legal-framework-for-e-invoicing-in-saudi-arabia",
+    "accounting/customer_invoices/electronic_invoicing/egypt#legal-framework-for-e-invoicing-in-egypt",
+    "accounting/customer_invoices/electronic_invoicing/saudi_arabia#compliance-with-saudi-arabia-s-e-invoicing-regulations",
+    "accounting/customer_invoices/electronic_invoicing/jordan#legal-framework-for-e-invoicing-in-jordan",
+    "accounting/customer_invoices/electronic_invoicing/jordan#compliance-with-jordan-s-e-invoicing-regulations"
+  ],
+  "input_tokens": 4115,
+  "output_tokens": 175,
+  "latency_s": 2.042,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

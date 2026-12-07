@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/bank#connect-a-bank-for-automatic-synchronization",
+    "accounting/bank/bank_synchronization#first-synchronization",
+    "accounting/bank#create-a-bank-account",
+    "accounting/bank/bank_synchronization",
+    "accounting/bank/bank_synchronization/basiq#connection-with-odoo",
+    "accounting/bank/bank_synchronization/ponto#configuration",
+    "accounting/bank/bank_synchronization/ponto#connection-with-odoo",
+    "accounting/payments/batch#create-a-bank-account"
+  ],
+  "input_tokens": 3216,
+  "output_tokens": 55,
+  "latency_s": 2.174,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

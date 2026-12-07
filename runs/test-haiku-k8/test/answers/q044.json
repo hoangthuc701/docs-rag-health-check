@@ -1,0 +1,24 @@
+{
+  "text": "To set up a withholding tax, create a negative tax:\n\n1. Go to Accounting > Configuration > Taxes and enter a negative amount in the Amount field [1].\n2. Open the Advanced Options tab and create a retention Tax Group [1].\n3. If the retention is a percentage of a regular tax, create a Tax with a Tax Computation of Group of Taxes, then set both the regular tax and the retention tax in the Definition tab [1].\n4. Once created, use the retention tax on customer forms, sales orders, and customer invoices [4].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/retention#configuration",
+    "accounting/taxes/retention#retention-taxes-on-invoices"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/retention#configuration",
+    "accounting/taxes/retention",
+    "accounting/taxes#basic-tax-configuration",
+    "accounting/taxes/retention#retention-taxes-on-invoices",
+    "accounting/reporting/customize#closing-entry",
+    "accounting/reporting/year_end#submit",
+    "accounting/get_started#accounting-configurations",
+    "accounting/reporting/tax_returns#tax-returns-journal"
+  ],
+  "input_tokens": 2066,
+  "output_tokens": 431,
+  "latency_s": 3.116,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

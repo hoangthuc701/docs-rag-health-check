@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states to use the Not Sent filter in the Invoices list view via the search bar, matching the reference and the cited excerpt's instructions.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 753,
+  "output_tokens": 72
+}

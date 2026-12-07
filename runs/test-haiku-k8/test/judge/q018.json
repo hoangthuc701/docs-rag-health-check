@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "It correctly gives Last Day under Accounting > Configuration > Settings > Fiscal Periods, but it says both settings belong in the Accounting Periods window and never mentions the Tax Return Periodicity section in Settings that the reference names for the quarterly VAT setting.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1170,
+  "output_tokens": 445
+}

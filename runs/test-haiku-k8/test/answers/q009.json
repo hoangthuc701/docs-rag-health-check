@@ -1,0 +1,23 @@
+{
+  "text": "No. Only PDF and XML formats are processed via an email alias associated with a journal [1]. JPEG files must be processed via email alias in the Documents app [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills/invoice_digitization#upload-via-email-alias"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/invoice_digitization#upload-via-email-alias",
+    "accounting/vendor_bills/invoice_digitization#vendor-bills-upload",
+    "accounting#send-copies-of-a-journal-s-invoices-or-bills",
+    "accounting/vendor_bills#automatically",
+    "accounting/vendor_bills/invoice_digitization#manual-upload",
+    "accounting/get_started/journals",
+    "accounting/customer_invoices/electronic_invoicing#configuration-2",
+    "accounting/vendor_bills#send-a-self-bill"
+  ],
+  "input_tokens": 3647,
+  "output_tokens": 54,
+  "latency_s": 18.713,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

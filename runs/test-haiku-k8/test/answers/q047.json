@@ -1,0 +1,23 @@
+{
+  "text": "Yes, CODA is supported: Belgium's Coded Statement of Account (CODA) is one of the listed import formats [1]. CODA files are mapped automatically, so no manual column mapping is needed [1]. I could not find this in the documentation: whether Odoo can split collective payments into individual lines.",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/transactions#import-transactions"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/transactions#import-transactions",
+    "accounting/payments/sepa_payments#export-xml-files",
+    "accounting/payments/batch",
+    "accounting/bank/bank_synchronization#third-party-providers",
+    "accounting/get_started/consolidation#consolidation-tools",
+    "accounting/bank/bank_synchronization",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/customer_invoices/electronic_invoicing/belgium#compliance-with-belgian-e-invoicing-regulations"
+  ],
+  "input_tokens": 4882,
+  "output_tokens": 301,
+  "latency_s": 3.062,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

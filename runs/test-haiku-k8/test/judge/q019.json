@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states all 11 Incoterms are available by default in Odoo, matching the reference and the cited excerpt [2] which lists the 11 terms.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 862,
+  "output_tokens": 81
+}

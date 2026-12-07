@@ -1,0 +1,25 @@
+{
+  "text": "You can't simply edit a posted invoice. Once confirmed, it can no longer be updated, though you can click Reset to draft if changes are needed [6]. The documentation also states that issuing a credit note is the only legal method for modifying a validated invoice [7].\n\nTo correct it with a credit note, open the invoice and click Credit Note, then choose Reverse [1]. Odoo opens a draft credit note prefilled with the original details, where you can update the product and quantity before clicking Confirm [1]. To rebill at the correct price, choose Reverse and Create invoice instead, which creates a validated credit note and opens a new draft invoice prefilled with the original details [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/customer_invoices/credit_notes",
+    "accounting/customer_invoices/credit_notes#issue-a-customer-credit-note"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/credit_notes#issue-a-customer-credit-note",
+    "accounting/taxes/B2B_B2C#avoid-changing-every-sale-order",
+    "accounting/taxes/avalara/avalara_portal#edit-transaction",
+    "accounting/bank/reconciliation#edit-lines-and-unreconcile-transactions",
+    "accounting/taxes/avalara/avatax_use#fixed-price-discounts",
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/customer_invoices/credit_notes",
+    "accounting/customer_invoices#manual-invoice-creation"
+  ],
+  "input_tokens": 3113,
+  "output_tokens": 547,
+  "latency_s": 3.629,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

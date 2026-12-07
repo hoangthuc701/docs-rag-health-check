@@ -1,0 +1,23 @@
+{
+  "text": "To make a payment term due a set number of days before the end of the month, enter a negative value in the After field of the Due Terms line [1]. Go to Accounting > Configuration > Payment Terms, click New, and add a line under Due Terms [1]. Then enter the negative number of days in the After field, and use the Example line to check the resulting due date [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/payment_terms#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/payment_terms#end-of-the-month-buffer",
+    "accounting/customer_invoices/payment_terms",
+    "accounting/customer_invoices/payment_terms#journal-entries",
+    "accounting/vendor_bills/deferred_expenses#configuration",
+    "accounting/customer_invoices/deferred_revenues#configuration",
+    "accounting/vendor_bills/deferred_expenses#generate-deferral-entries-on-validation",
+    "accounting/get_started#prepare-invoices-and-bills"
+  ],
+  "input_tokens": 5460,
+  "output_tokens": 230,
+  "latency_s": 2.094,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

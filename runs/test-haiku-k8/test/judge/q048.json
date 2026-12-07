@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer covers the reference's key facts: a confirmed invoice can't be updated but can be reset to draft, and a credit note is the only legal way to cancel, refund, or modify a validated invoice. Each claim is backed by the cited excerpts.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1760,
+  "output_tokens": 377
+}

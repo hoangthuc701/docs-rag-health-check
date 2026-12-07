@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the key fact of three validations without edits, matching the reference, and its claims about the Autopost Bills window and the per-vendor Auto-post bills setting are supported by excerpts [1] and [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1292,
+  "output_tokens": 95
+}

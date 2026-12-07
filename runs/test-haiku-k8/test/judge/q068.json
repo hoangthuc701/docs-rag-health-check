@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer lists the same countries as the reference (Austria, Belgium, Finland, Germany, Netherlands), and the cited excerpt states these exact examples and that the list is non-exhaustive, so the added caveat is accurate.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 770,
+  "output_tokens": 101
+}

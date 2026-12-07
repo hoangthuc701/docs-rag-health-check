@@ -1,0 +1,24 @@
+{
+  "text": "After three validations without edits. When the third uploaded bill is confirmed without any edits, an Autopost Bills window appears [2]. This option is set per vendor under the Auto-post bills field, which must be set to \"Ask after 3 validations without edits\" [1][2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills/invoice_digitization#automatic-vendor-bill-posting",
+    "accounting/vendor_bills#automatically"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills#automatically",
+    "accounting/vendor_bills/invoice_digitization#automatic-vendor-bill-posting",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/vendor_bills",
+    "accounting/vendor_bills/invoice_digitization#purchase-order-matching",
+    "accounting/vendor_bills#self-billing",
+    "accounting/vendor_bills#bill-confirmation",
+    "accounting/payments#for-multiple-invoices-or-bills"
+  ],
+  "input_tokens": 2996,
+  "output_tokens": 87,
+  "latency_s": 3.535,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

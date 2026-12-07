@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/vendor_bills/invoice_digitization#digitization-and-data-recognition-with-ai",
+    "accounting/vendor_bills/invoice_digitization",
+    "accounting/vendor_bills/invoice_digitization#purchase-order-matching",
+    "accounting/vendor_bills/invoice_digitization#configuration",
+    "accounting/vendor_bills/invoice_digitization#automatic-vendor-bill-posting",
+    "accounting/vendor_bills#automatically",
+    "accounting/vendor_bills/invoice_digitization#vendor-bills-upload",
+    "accounting/vendor_bills/invoice_digitization#pricing"
+  ],
+  "input_tokens": 2854,
+  "output_tokens": 13,
+  "latency_s": 1.263,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

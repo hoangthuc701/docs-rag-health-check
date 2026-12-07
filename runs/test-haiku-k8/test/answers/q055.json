@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/customer_invoices/electronic_invoicing#send-invoices",
+    "accounting/vendor_bills#send-a-self-bill",
+    "accounting/customer_invoices/electronic_invoicing#configuration-2",
+    "accounting/customer_invoices/electronic_invoicing#peppol",
+    "accounting/customer_invoices/electronic_invoicing/slovakia#compliance-with-slovak-e-invoicing-regulations",
+    "accounting/customer_invoices/electronic_invoicing#vendor-bills-reception-in-documents",
+    "accounting/customer_invoices/electronic_invoicing/belgium#compliance-with-belgian-e-invoicing-regulations",
+    "accounting/customer_invoices/electronic_invoicing#add-extra-fields"
+  ],
+  "input_tokens": 5856,
+  "output_tokens": 161,
+  "latency_s": 2.265,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

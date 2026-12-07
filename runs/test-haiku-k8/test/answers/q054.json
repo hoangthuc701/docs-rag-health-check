@@ -1,0 +1,25 @@
+{
+  "text": "The tax amount is **90.91**, which leaves a tax-excluded price of 909.09 and a total of 1,000.00 [3][6].\n\nThis applies to the Percentage of Price computation with Included in Price set to Tax Included [3]. The separate \"percentage of the tax-included total\" computation is rarely used and is not the one described here [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/tax_computation#percentage-of-price",
+    "accounting/taxes/tax_computation#tax-excluded-included-toggle",
+    "accounting/taxes/tax_computation#percentage-of-price-tax-included"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/tax_computation#percentage-of-price-tax-included",
+    "accounting/taxes/B2B_B2C",
+    "accounting/taxes/tax_computation#percentage-of-price",
+    "accounting/taxes/tax_computation#included-in-price",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes",
+    "accounting/taxes/tax_computation#tax-excluded-included-toggle",
+    "accounting/taxes/B2B_B2C#introduction",
+    "accounting/taxes/tax_computation#fixed"
+  ],
+  "input_tokens": 5541,
+  "output_tokens": 461,
+  "latency_s": 3.61,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

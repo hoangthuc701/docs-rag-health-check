@@ -1,0 +1,23 @@
+{
+  "text": "By default, all 11 Incoterms are available in Odoo [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/incoterms"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/electronic_invoicing/brazil",
+    "accounting/customer_invoices/incoterms",
+    "accounting/bank",
+    "accounting/customer_invoices/electronic_invoicing/basque_country",
+    "accounting/customer_invoices/electronic_invoicing/denmark#data-lifecycle-management",
+    "accounting/customer_invoices/electronic_invoicing/denmark#continuous-data-availability",
+    "accounting/customer_invoices/electronic_invoicing/basque_country#compliance-with-basque-e-invoicing-regulations",
+    "accounting/get_started#prepare-the-inventory"
+  ],
+  "input_tokens": 3177,
+  "output_tokens": 24,
+  "latency_s": 7.377,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

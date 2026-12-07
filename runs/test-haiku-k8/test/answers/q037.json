@@ -1,0 +1,23 @@
+{
+  "text": "Yes. Use the duplicate transaction view:\n\n1. Go to the Accounting Dashboard and click the bank journal's name to open the Bank Matching view. [1]\n2. Open the Actions menu and click Find Duplicate Transactions. [1]\n3. Select a Starting Date to display the potential duplicates, then select the transactions to remove and click Delete Selected. [1]\n\nPotential duplicates are matched by amount, date, and account number, or by transaction ID for bank-synced transactions. [1] Any duplicates flagged by the bank sync provider appear in the Provider Duplicates tab, which only shows when the provider has flagged some. [1]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/transactions#duplicate-transactions"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/transactions#duplicate-transactions",
+    "accounting/bank/bank_synchronization#duplicate-transactions",
+    "accounting/bank/bank_synchronization#missing-transactions",
+    "accounting/reporting/customize#prefix-of-account-codes-engine",
+    "accounting/bank/transactions#statement-viewing-editing-and-printing",
+    "accounting/get_started#import-invoices-and-bills",
+    "accounting/bank/transactions#statement-creation",
+    "accounting/bank/reconciliation#bank-reconciliation-view"
+  ],
+  "input_tokens": 3748,
+  "output_tokens": 385,
+  "latency_s": 4.992,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

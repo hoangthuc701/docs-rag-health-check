@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the exclamation triangle means a quantity change and the downward/upward arrows mean bill price lower/higher than the PO, matching the reference and cited excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1323,
+  "output_tokens": 85
+}

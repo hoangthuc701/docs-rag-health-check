@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer lists all four methods matching the reference, and its extra descriptions of Straight Line and Declining are accurately supported by excerpt [3].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1474,
+  "output_tokens": 79
+}

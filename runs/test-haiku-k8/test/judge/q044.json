@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer contains the reference's key steps (negative amount in Accounting > Configuration > Taxes, retention Tax Group in Advanced Options) and the extra details are all supported by cited excerpts [1] and [4].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1005,
+  "output_tokens": 98
+}

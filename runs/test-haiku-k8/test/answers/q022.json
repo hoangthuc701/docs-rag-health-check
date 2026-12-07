@@ -1,0 +1,24 @@
+{
+  "text": "**Single invoice:** The documentation only describes changing the sequence format. Open the last confirmed invoice, click Reset to Draft, and edit its reference number, and Odoo then applies that format to future invoices [3]. It does not describe renumbering just one invoice on its own.\n\n**Multiple invoices:** Use mass-resequencing, which requires administrator or advisor access [1]:\n1. Activate developer mode [1].\n2. Open the Customer Invoices journal from the Accounting Dashboard and select the invoices [1].\n3. Click Actions, then select Resequence [1].\n4. In Ordering, choose Keep current order or Reorder by accounting date [1].\n5. Set the First New Sequence [1].\n6. Click Preview Modifications, then Confirm [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/sequence#changing-the-default-sequence",
+    "accounting/customer_invoices/sequence#mass-resequencing-invoices"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/sequence#mass-resequencing-invoices",
+    "accounting/customer_invoices/sequence",
+    "accounting/customer_invoices/sequence#changing-the-default-sequence",
+    "accounting/vendor_bills/sequence#mass-resequencing-vendor-bills",
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/payments/follow_up#follow-ups-for-one-customer",
+    "accounting/customer_invoices#manual-invoice-creation",
+    "accounting/vendor_bills/sequence"
+  ],
+  "input_tokens": 4084,
+  "output_tokens": 668,
+  "latency_s": 11.639,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

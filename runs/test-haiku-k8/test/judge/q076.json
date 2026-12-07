@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives 1 May with the same calculation steps as the reference (28 March + 5 days = 2 April, end of month 30 April, on the 1st = 1 May), and the cited excerpt's worked example supports every step.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1048,
+  "output_tokens": 99
+}

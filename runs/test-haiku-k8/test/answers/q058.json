@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/bank/bank_synchronization/ponto",
+    "accounting/bank/bank_synchronization/ponto#why-has-the-authorization-expired",
+    "accounting/bank/bank_synchronization/ponto#troubleshooting",
+    "accounting/bank/bank_synchronization/ponto#vendor-payments-with-ponto",
+    "accounting/bank/bank_synchronization/ponto#configuration",
+    "accounting/bank/bank_synchronization/ponto#ponto-account-creation",
+    "accounting/bank/bank_synchronization/ponto#connection-with-odoo",
+    "accounting/bank/bank_synchronization#troubleshooting"
+  ],
+  "input_tokens": 1992,
+  "output_tokens": 13,
+  "latency_s": 1.304,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}
