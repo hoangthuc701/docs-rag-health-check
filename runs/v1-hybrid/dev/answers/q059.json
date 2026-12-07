@@ -1,0 +1,20 @@
+{
+  "text": "To have entries created automatically when bills hit your equipment account, set that account's automation to \"Create and validate.\" Account types of Fixed Assets and Non-current Assets can automate entry creation. Open the account, click View, go to the Automation tab, and choose \"Create and validate.\" You must also select a Deferred Expense Model [2].\n\nOnce set, whenever a transaction is posted on the account, an entry is created and immediately validated [2]. The excerpts don't explicitly confirm that this automatic entry creates an asset record, so verify this in your database. The alternative \"Create in draft\" option creates a draft that you must fill out before it is validated [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/chart_of_accounts#assets"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/assets#manual-creation",
+    "accounting/get_started/chart_of_accounts#assets",
+    "accounting/vendor_bills/assets#creation-from-a-vendor-bill",
+    "accounting/vendor_bills#automatically",
+    "accounting/vendor_bills#create-a-self-bill"
+  ],
+  "input_tokens": 1796,
+  "output_tokens": 602,
+  "latency_s": 4.643,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

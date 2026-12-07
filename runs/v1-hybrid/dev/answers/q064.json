@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/get_started#payment-terms",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/payment_terms#using-payment-terms",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments",
+    "accounting/customer_invoices/payment_terms"
+  ],
+  "input_tokens": 2782,
+  "output_tokens": 13,
+  "latency_s": 1.334,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

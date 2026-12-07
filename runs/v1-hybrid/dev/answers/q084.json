@@ -1,0 +1,21 @@
+{
+  "text": "Credit note references start with R, followed by the related document number, for example RINV/2025/0004 for invoice INV/2025/0004 [1]. Yes, credit notes can use a separate sequence. Enabling the \"Dedicated Credit Note Sequence\" option on a sales journal makes credit notes increment separately from the main invoice sequence [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/credit_notes#issue-a-customer-credit-note",
+    "accounting/get_started/journals#sales"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/credit_notes#issue-a-customer-credit-note",
+    "accounting/customer_invoices/sequence",
+    "accounting/get_started/journals#sales",
+    "accounting/customer_invoices/credit_notes",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments"
+  ],
+  "input_tokens": 2367,
+  "output_tokens": 207,
+  "latency_s": 2.174,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

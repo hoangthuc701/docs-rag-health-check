@@ -1,0 +1,20 @@
+{
+  "text": "Yes. From the bills list, group by Payment Method, select the relevant bills and click Pay, then enable the Group Payments option to combine all payments from the same contact into a single payment [2]. Leave the option unchecked if you want separate payments instead [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/pay_checks",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/vendor_bills#payment-and-reconciliation",
+    "accounting/payments/sepa_payments#registering-payments"
+  ],
+  "input_tokens": 2374,
+  "output_tokens": 84,
+  "latency_s": 2.237,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

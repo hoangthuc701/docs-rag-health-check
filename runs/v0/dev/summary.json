@@ -3,14 +3,15 @@
   "run": "v0",
   "k": 5,
   "table": {
+    "retrieval": "bm25",
     "questions": "50 (40 answerable, 10 unanswerable)",
     "recall@5": "73.8%",
     "recall@5 single": "73.3%",
     "recall@5 multi": "75.0%",
     "refused when docs have no answer": "90.0%",
-    "refused although docs answer it": "20.0%",
-    "answers citing >=1 gold section": "93.8%",
-    "citations that point to gold": "76.1%",
+    "refused although docs answer it": "15.0%",
+    "answers citing >=1 gold section": "94.1%",
+    "citations that point to gold": "75.5%",
     "model": "occ/claude-haiku-5-5",
     "latency p50": "2.17 s",
     "tokens per question (in/out)": "2316 / 190",
@@ -109,13 +110,12 @@
       "id": "q021",
       "kind": "multi",
       "recall": 0.5,
-      "refused": true,
+      "refused": false,
       "cited": 1,
       "cited_ok": 1,
       "correct": null,
       "failures": [
-        "retrieval_miss",
-        "wrong_refusal"
+        "retrieval_miss"
       ]
     },
     {
@@ -197,13 +197,13 @@
       "id": "q031",
       "kind": "multi",
       "recall": 0.5,
-      "refused": true,
+      "refused": false,
       "cited": 2,
       "cited_ok": 1,
       "correct": null,
       "failures": [
         "retrieval_miss",
-        "wrong_refusal"
+        "citation_off_gold"
       ]
     },
     {

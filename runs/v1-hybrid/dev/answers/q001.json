@@ -1,0 +1,21 @@
+{
+  "text": "Yes. You can manually override the Intra-Community Valid field on the contact if the automatic VIES check is wrong, for example when a company was recently created and its VAT number is not yet in VIES [1].\n\nThe override is logged in the chatter for transparency [1].\n\nOdoo still checks the VAT number format against that country's expected format, regardless of the VIES check [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/vat_verification#vies-vat-number-verification",
+    "accounting/taxes/vat_verification"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/vat_verification#vies-vat-number-verification",
+    "accounting/taxes/vat_verification",
+    "accounting/reporting/tax_returns#review",
+    "accounting/get_started/tax_units#fiscal-position",
+    "accounting#vat"
+  ],
+  "input_tokens": 2670,
+  "output_tokens": 401,
+  "latency_s": 3.272,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

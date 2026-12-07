@@ -25,6 +25,9 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("--run", help="run name; omit to score retrieval only")
     e.add_argument("-k", type=int, default=5)
     e.add_argument("--limit", type=int)
+    for cmd in (a, e):
+        cmd.add_argument("--retrieval", choices=["bm25", "dense", "hybrid"],
+                         help="default: RETRIEVAL in .env, else hybrid")
     args = p.parse_args(argv)
 
     if args.cmd == "index":
@@ -37,7 +40,7 @@ def main(argv: list[str] | None = None) -> int:
         from .answer import answer
         from .providers import Settings
         from .retrieve import Retriever
-        hits = Retriever().search(args.question, args.k)
+        hits = Retriever(mode=args.retrieval).search(args.question, args.k)
         ans = answer(Settings.from_env(), args.question, hits)
         print(ans.text, "\n")
         for h in hits:
@@ -48,7 +51,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.cmd == "eval":
         from .evaluate import print_table, run
-        print_table(run(args.split, args.run, args.k, args.limit))
+        print_table(run(args.split, args.run, args.k, args.limit, args.retrieval))
         return 0
     return 1
 

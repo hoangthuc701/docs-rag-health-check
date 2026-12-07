@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/taxes/avalara#fiscal-country",
+    "accounting/taxes/avalara#avalara-direct",
+    "accounting/taxes/avalara",
+    "accounting/taxes/avalara#available-integrations",
+    "accounting/taxes/avalara#avalara-included"
+  ],
+  "input_tokens": 2189,
+  "output_tokens": 48,
+  "latency_s": 1.933,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,22 @@
+{
+  "text": "1. Set daily rate updates: go to Accounting > Configuration > Settings, find Automatic Currency Rates in the Currencies section, and change the Interval from Manually to Daily [3].\n2. Confirm the gain/loss accounts and journals: under Accounting > Configuration > Currencies, define the accounts and journals used to record exchange rate gains or losses [2].\n3. At month end, open Accounting > Review > Unrealized Currencies, set the report Date, and check the Adjustment column for your USD bank balance [1].\n4. Click Adjustment Entry, then select a Journal, an Expense Account, and an Income Account to process the unrealized gains or losses. Set a Reversal Date so Odoo reverses the entry [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/multi_currency#automatic-update",
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting/bank/foreign_currency#unrealized-currencies-report"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/foreign_currency#unrealized-currencies-report",
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting/get_started/multi_currency#automatic-update",
+    "accounting#reporting-2",
+    "accounting/vendor_bills/deferred_expenses#configuration"
+  ],
+  "input_tokens": 2691,
+  "output_tokens": 511,
+  "latency_s": 4.799,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

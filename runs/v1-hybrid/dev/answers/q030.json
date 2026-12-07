@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/customer_invoices/snailmail#pricing",
+    "accounting/customer_invoices/snailmail#sending-invoices-by-post",
+    "accounting/customer_invoices/snailmail#configuration",
+    "accounting/taxes/B2B_B2C#introduction",
+    "accounting/customer_invoices/snailmail"
+  ],
+  "input_tokens": 1632,
+  "output_tokens": 91,
+  "latency_s": 2.55,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

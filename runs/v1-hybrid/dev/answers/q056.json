@@ -1,0 +1,20 @@
+{
+  "text": "Odoo's server checks once a day whether an entry must be posted, so it can take up to 24 hours for an entry to change from Draft to Posted [1]. Deferred expense entries are spread across periodic entries, so a draft entry may simply be waiting for the next daily check [1]. If the entry is still Draft after that window, the excerpts do not say what else could be causing it, so I could not find this in the documentation for further causes.",
+  "refused": true,
+  "cited_ids": [
+    "accounting/vendor_bills/deferred_expenses"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/vendor_bills/deferred_expenses#generate-deferral-entries-on-validation",
+    "accounting/reporting/tax_returns#submit",
+    "accounting/reporting/tax_returns#review",
+    "accounting/get_started/chart_of_accounts#assets"
+  ],
+  "input_tokens": 3076,
+  "output_tokens": 230,
+  "latency_s": 2.439,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

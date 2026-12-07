@@ -1,0 +1,20 @@
+{
+  "text": "You can net them from the reconciliation view under Accounting > Accounting > Reconcile, since no bank transaction is needed [2].\n\n1. Go to Accounting > Accounting > Reconcile [2].\n2. Select the journal items that debit or credit the receivable and payable accounts and represent the debts to net [2].\n3. Click Reconcile [2].\n4. If the amounts don't match exactly, choose how to handle the remaining balance in the Write-Off Entry popup: allow partials, use a reconciliation model to write off the balance, or manually select an account [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/reconciliation#netting-without-bank-transactions"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started#open-invoices-and-bills",
+    "accounting/bank/reconciliation#netting-without-bank-transactions",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/payments#reconciling-payments-with-bank-transactions"
+  ],
+  "input_tokens": 3075,
+  "output_tokens": 257,
+  "latency_s": 2.662,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

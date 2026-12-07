@@ -1,0 +1,20 @@
+{
+  "text": "1. Go to Accounting > Review > Annual Report and click New. [1]\n2. In the Create an Annual Report window, enter a Title and, if necessary, update the start and end Dates. [1]\n3. If needed, update the Responsibles field so other users can access and edit the report. [1]\n4. Click Save. A Draft annual report card is then created in the Annual Reports Kanban view. [1]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/annual-report#create-an-annual-report"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/annual-report#create-an-annual-report",
+    "accounting/reporting/annual-report#export-an-annual-report",
+    "accounting/reporting/annual-report#edit-an-annual-report",
+    "accounting/reporting/annual-report",
+    "accounting/reporting/annual-report#additional-content"
+  ],
+  "input_tokens": 2392,
+  "output_tokens": 379,
+  "latency_s": 2.79,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

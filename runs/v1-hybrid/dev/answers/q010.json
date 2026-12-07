@@ -1,0 +1,20 @@
+{
+  "text": "No, you cannot view the key again. You can copy an Odoo API key only when it is created, so you would need to create a new one and delete the old one [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/silverfin#odoo-api-key"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/silverfin#odoo-api-key",
+    "accounting/reporting/silverfin#for-all-databases-fiduciaries",
+    "accounting/reporting/silverfin#per-database",
+    "accounting/reporting/silverfin#configuration",
+    "accounting/taxes/avalara#connect-to-avalara"
+  ],
+  "input_tokens": 1480,
+  "output_tokens": 94,
+  "latency_s": 1.789,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

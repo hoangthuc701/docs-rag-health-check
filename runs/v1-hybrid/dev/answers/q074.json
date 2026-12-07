@@ -1,0 +1,20 @@
+{
+  "text": "Yes, sales and purchase journals can automatically send their invoices or bills to external email addresses, in XML format [1]. To set this up, go to Accounting > Configuration > Journals, open the journal, and enter the address in the Send Copy To field under the Advanced Settings tab [1]. Multiple addresses are allowed, separated by a semicolon with no space (e.g., sample1@example.com;sample2@example.com) [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting#send-copies-of-a-journal-s-invoices-or-bills"
+  ],
+  "retrieved_ids": [
+    "accounting#send-copies-of-a-journal-s-invoices-or-bills",
+    "accounting#share-invoices-with-external-accountants",
+    "accounting/customer_invoices#sending-multiple-invoices",
+    "accounting/vendor_bills/invoice_digitization#upload-via-email-alias",
+    "accounting/customer_invoices/electronic_invoicing#configuration-2"
+  ],
+  "input_tokens": 2102,
+  "output_tokens": 143,
+  "latency_s": 2.532,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

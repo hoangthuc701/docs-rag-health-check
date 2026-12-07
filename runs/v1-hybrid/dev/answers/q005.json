@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/get_started/tax_units",
+    "accounting/get_started/tax_units#configuration",
+    "accounting/get_started/tax_units#tax-report",
+    "accounting/taxes/tax_computation#group-of-taxes",
+    "accounting/taxes/tax_computation#custom-formula"
+  ],
+  "input_tokens": 1721,
+  "output_tokens": 63,
+  "latency_s": 1.573,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

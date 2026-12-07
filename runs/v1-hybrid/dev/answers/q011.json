@@ -1,0 +1,20 @@
+{
+  "text": "To reset a submitted VAT return entry to draft:\n\n1. Click the vertical ellipsis icon on the tax return line and select View Entry [1].\n2. Remove the Lock Tax Return date manually using a lock date exception [1].\n3. Click Reset to Draft on the entry [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/tax_returns#submit"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/tax_returns#submit",
+    "accounting/reporting/tax_returns#review",
+    "accounting/reporting/tax_returns#pay",
+    "accounting/reporting/year_end#submit",
+    "accounting/reporting/tax_returns#vat-report"
+  ],
+  "input_tokens": 2814,
+  "output_tokens": 334,
+  "latency_s": 2.681,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

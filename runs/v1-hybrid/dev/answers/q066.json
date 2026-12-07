@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/payments/batch",
+    "accounting/payments#for-multiple-invoices-or-bills",
+    "accounting/payments#auto-reconcile-feature",
+    "accounting/get_started/cheat_sheet#bank-reconciliation",
+    "accounting/vendor_bills#bill-completion"
+  ],
+  "input_tokens": 2753,
+  "output_tokens": 97,
+  "latency_s": 2.163,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

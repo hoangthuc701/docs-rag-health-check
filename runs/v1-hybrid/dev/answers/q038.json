@@ -1,0 +1,20 @@
+{
+  "text": "Once you post an entry in a restricted journal, you cannot disable the feature anymore [1]. The excerpts do not say whether the option can be turned off before any entry has been posted, so I could not find this in the documentation. If entries have already been posted, the hash setting cannot be reverted [1].",
+  "refused": true,
+  "cited_ids": [
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash",
+    "accounting/reporting/data_inalterability#inalterability-features",
+    "accounting/reporting/data_inalterability#report-download",
+    "accounting/reporting/data_inalterability",
+    "accounting/reporting/data_inalterability#secure-entries-wizard"
+  ],
+  "input_tokens": 2084,
+  "output_tokens": 392,
+  "latency_s": 3.559,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/taxes/avalara#migrate-to-avalara-included",
+    "accounting/bank/bank_synchronization#missing-transactions",
+    "accounting/taxes/avalara#avalara-included",
+    "accounting/bank/internal_transfers#configuration",
+    "accounting/bank/transactions#import-transactions"
+  ],
+  "input_tokens": 2459,
+  "output_tokens": 13,
+  "latency_s": 2.272,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

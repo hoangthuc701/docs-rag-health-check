@@ -1,0 +1,21 @@
+{
+  "text": "Yes, SDD mandates can close automatically: they are closed 36 months after the date of the last collection [1]. You can also set a date in the Validity field, after which the mandate is closed automatically [3]. If the Validity field is left empty, the mandate remains active until it is closed or revoked [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/sepa_payments#closing-or-revoking-a-mandate",
+    "accounting/payments/sepa_payments#creating-mandates"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/sepa_payments#closing-or-revoking-a-mandate",
+    "accounting/payments/sepa_payments#mandates",
+    "accounting/payments/sepa_payments#creating-mandates",
+    "accounting/payments/sepa_payments",
+    "accounting/payments/sepa_payments#processing-sdd-payments"
+  ],
+  "input_tokens": 2504,
+  "output_tokens": 182,
+  "latency_s": 2.636,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

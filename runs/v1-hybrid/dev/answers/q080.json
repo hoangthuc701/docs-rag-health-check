@@ -1,0 +1,20 @@
+{
+  "text": "No. The documentation states that at least two bank or cash accounts are needed to make internal transfers [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/internal_transfers"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/internal_transfers",
+    "accounting/bank/internal_transfers#configuration",
+    "accounting/bank/internal_transfers#register-an-internal-transfer-from-one-bank-to-another",
+    "accounting/bank/reconciliation_models#internal-transfers",
+    "accounting/payments/batch#create-a-bank-account"
+  ],
+  "input_tokens": 2224,
+  "output_tokens": 34,
+  "latency_s": 1.786,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

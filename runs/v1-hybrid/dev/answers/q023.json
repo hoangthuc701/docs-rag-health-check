@@ -1,0 +1,20 @@
+{
+  "text": "After you click Pause, the depreciation is On Hold and can be resumed later [1]. To resume it, click Resume Depreciation, select a Date, enter a Note, and click Resume [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills/assets#asset-modification-and-disposal"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/assets#asset-modification-and-disposal",
+    "accounting/vendor_bills/assets#configuration",
+    "accounting/vendor_bills/assets#settings",
+    "accounting/vendor_bills/assets#asset-account",
+    "accounting/vendor_bills/assets#asset-modification-and-disposal~2"
+  ],
+  "input_tokens": 4182,
+  "output_tokens": 105,
+  "latency_s": 1.859,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

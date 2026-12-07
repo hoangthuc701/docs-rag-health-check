@@ -1,0 +1,20 @@
+{
+  "text": "You need the Define Taxes as Python Code (account_python_tax) module to use Custom Formula taxes [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/tax_computation#custom-formula"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/tax_computation#custom-formula",
+    "accounting/reporting/customize#report-configuration~2",
+    "accounting/taxes/tax_computation#tax-computation",
+    "accounting/reporting/customize#report-configuration",
+    "accounting/reporting/customize#custom-python-function-engine"
+  ],
+  "input_tokens": 3126,
+  "output_tokens": 39,
+  "latency_s": 3.087,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

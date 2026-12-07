@@ -40,6 +40,8 @@ def test_parse_citations_and_refusal():
     hits = [Hit(Chunk(c, "d", [], "", 1, 1), 1.0, i + 1) for i, c in enumerate(["a", "b"])]
     assert parse("Do X [2]. Then Y [1][2]. Z [7].", hits) == (False, ["b", "a"], [7])
     assert parse(REFUSAL, hits)[0] is True
+    # a cited answer that hedges about missing details is an answer, not a refusal
+    assert parse(f"It takes up to 24 hours [1]. For other causes, {REFUSAL.lower()}", hits)[0] is False
 
 
 def test_headings_and_markup():

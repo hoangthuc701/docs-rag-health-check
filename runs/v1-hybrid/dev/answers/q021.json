@@ -1,0 +1,20 @@
+{
+  "text": "The optional Restrictive Audit Trail stops tracked records from being deleted; they can only be cancelled or archived instead [1]. To enable it, go to Accounting > Settings > Configuration, scroll to the Reporting section, and tick Restrictive Audit Trail [1].\n\nI could not find this in the documentation: the excerpts don't describe how to retire a GL account that already has transactions.",
+  "refused": true,
+  "cited_ids": [
+    "accounting/reporting#audit-trail"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting#audit-trail",
+    "accounting/customer_invoices/electronic_invoicing/denmark#immutable-transaction-records",
+    "accounting/reporting/analytic_accounting#analytic-distribution-models~2",
+    "accounting/bank/reconciliation#netting-without-bank-transactions",
+    "accounting/reporting/year_end#closing-a-fiscal-year"
+  ],
+  "input_tokens": 2584,
+  "output_tokens": 670,
+  "latency_s": 3.981,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

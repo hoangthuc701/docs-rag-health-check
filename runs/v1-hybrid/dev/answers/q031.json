@@ -1,0 +1,21 @@
+{
+  "text": "To limit the retrieval period, set a date in the Lock Everything field before connecting: go to Accounting > Accounting > Lock Dates and save it [2]. If the journal has no transactions, all available past transactions are retrieved unless you set this limit [2].\n\nThe Lock Everything date prevents modifications to posted journal entries dated on or before that date [4]. It also prevents posting new entries dated on or before that date, and the system moves such entries to the day after the lock date [4].\n\nThen connect the bank from the Accounting Dashboard by clicking New and selecting the Bank card [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/bank_synchronization#first-synchronization",
+    "accounting/reporting/year_end#lock-everything-date"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/year_end#lock-date-exception",
+    "accounting/bank/bank_synchronization#first-synchronization",
+    "accounting/bank/bank_synchronization#why-are-no-transactions-visible",
+    "accounting/reporting/year_end#lock-everything-date",
+    "accounting/get_started#opening-bank-and-credit-card-transactions"
+  ],
+  "input_tokens": 2278,
+  "output_tokens": 486,
+  "latency_s": 3.824,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

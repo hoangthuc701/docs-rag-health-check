@@ -1,0 +1,21 @@
+{
+  "text": "No, a record can only have payment terms or a fixed due date, not both, because they are mutually exclusive [3]. Customers can see the installment dates if the payment terms have the Show installment dates checkbox ticked, which displays a breakdown of each payment and its due date on the invoice report [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started#payment-terms",
+    "accounting/customer_invoices/payment_terms#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/payment_terms",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/get_started#payment-terms",
+    "accounting/customer_invoices/payment_terms#using-payment-terms",
+    "accounting/customer_invoices/payment_terms#journal-entries"
+  ],
+  "input_tokens": 2700,
+  "output_tokens": 246,
+  "latency_s": 2.343,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

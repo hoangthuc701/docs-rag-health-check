@@ -48,8 +48,14 @@ class Answer:
         return asdict(self)
 
 
+def is_refusal(text: str) -> bool:
+    """A refusal states the fixed line and cites nothing. A cited answer that also says
+    'the docs don't cover the rest' is a (partial) answer, not a refusal."""
+    return REFUSAL.lower().rstrip(".") in text.lower() and not re.search(r"\[\d+\]", text)
+
+
 def parse(text: str, hits: list[Hit]) -> tuple[bool, list[str], list[int]]:
-    refused = REFUSAL.lower().rstrip(".") in text.lower()
+    refused = is_refusal(text)
     cited, bad = [], []
     for n in (int(x) for x in re.findall(r"\[(\d+)\]", text)):
         if 1 <= n <= len(hits):

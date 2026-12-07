@@ -1,0 +1,21 @@
+{
+  "text": "The excerpts do not say whether check and SEPA payments can be mixed in one batch. Batches group customer or vendor payments into a single file, and file formats are region-specific [4]. By default, the SEPA-compliant XML files Odoo generates use the PAIN.001.001.09 format [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/batch",
+    "accounting/payments/sepa_payments#export-xml-files"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/batch#configuration",
+    "accounting/payments/sepa_payments#processing-sdd-payments",
+    "accounting/payments/sepa_payments#export-xml-files",
+    "accounting/payments/batch",
+    "accounting/payments/sepa_payments#registering-payments"
+  ],
+  "input_tokens": 2157,
+  "output_tokens": 271,
+  "latency_s": 6.092,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

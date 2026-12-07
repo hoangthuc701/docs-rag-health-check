@@ -1,0 +1,21 @@
+{
+  "text": "The CABA short code is the default short code for the Cash Basis Taxes journal, so its journal entries are named with CABA [1]. This journal is defined after you enable Cash Basis in Accounting > Configuration > Settings [1]. When Cash Basis is enabled, an extra journal entry records the tax debit or credit once the invoice or vendor bill is reconciled with the payment [4].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/cash_basis#configuration",
+    "accounting/taxes#automatic-generation-of-tax-journal-items"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/cash_basis#configuration",
+    "accounting/get_started/journals",
+    "accounting/customer_invoices/credit_notes#journal-entries",
+    "accounting/taxes#automatic-generation-of-tax-journal-items",
+    "accounting/get_started#journals"
+  ],
+  "input_tokens": 2450,
+  "output_tokens": 283,
+  "latency_s": 2.323,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

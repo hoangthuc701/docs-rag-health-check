@@ -1,0 +1,21 @@
+{
+  "text": "When the price is registered tax-excluded at 8.26€, the 21% tax gives 8.26€ × 1.21 = 9.99€, so the tax-included total is 9.99€ [3]. This matches the B2B example, where 8.26€ + 1.73€ = 9.99€ [1]. A 10€ tax-included price instead splits into 8.26€ excluding tax and 1.74€ of tax, because the two price bases are not symmetrical [3][1]. To get exactly 10€ with tax, you need to set the price as tax-included on the product, or use a B2C pricelist and fiscal position on the quotation [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/B2B_B2C",
+    "accounting/taxes/B2B_B2C#test-by-creating-a-quotation"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/B2B_B2C#test-by-creating-a-quotation",
+    "accounting/taxes/tax_computation#tax-excluded-included-toggle",
+    "accounting/taxes/B2B_B2C",
+    "accounting/get_started/multi_currency#bank-transactions",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2"
+  ],
+  "input_tokens": 3167,
+  "output_tokens": 622,
+  "latency_s": 4.305,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

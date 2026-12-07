@@ -1,0 +1,20 @@
+{
+  "text": "If a record matches several automated reconciliation models, the first one in the sequence of models is applied [5]. You can rearrange the order by dragging and dropping the handle icon next to the model name [5].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/reconciliation_models#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/reconciliation#reconcile-transactions",
+    "accounting/bank/reconciliation#reconciliation-models",
+    "accounting/bank/reconciliation_models#matching-conditions",
+    "accounting/bank/reconciliation#possible-actions",
+    "accounting/bank/reconciliation_models#configuration"
+  ],
+  "input_tokens": 2850,
+  "output_tokens": 63,
+  "latency_s": 1.408,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

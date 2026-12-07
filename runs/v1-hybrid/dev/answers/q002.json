@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/payments#online-payments",
+    "accounting/taxes/avalara/avatax_use#automatic-triggers",
+    "accounting/customer_invoices#manual-invoice-creation",
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice"
+  ],
+  "input_tokens": 2483,
+  "output_tokens": 172,
+  "latency_s": 2.213,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}
