@@ -2,6 +2,7 @@
 
     python -m docs_rag index                      # rebuild var/chunks.jsonl from data/odoo
     python -m docs_rag ask "how do I ...?"        # one question, answer with citations
+    python -m docs_rag serve                      # web UI on http://127.0.0.1:8000
     python -m docs_rag eval --split dev           # retrieval only, free
     python -m docs_rag eval --split dev --run v0  # retrieval + answers (calls the model)
     python -m docs_rag judge --split dev --run v0 # grade cached answers (JUDGE_* in .env, else LLM_*)
@@ -22,7 +23,9 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("index", help="rebuild the chunk list")
     a = sub.add_parser("ask", help="answer one question")
     a.add_argument("question")
-    a.add_argument("-k", type=int, default=5)
+    a.add_argument("-k", type=int, default=8)
+    w = sub.add_parser("serve", help="web UI on http://127.0.0.1:8000")
+    w.add_argument("--port", type=int, default=8000)
     e = sub.add_parser("eval", help="score a question split")
     e.add_argument("--split", default="dev")
     e.add_argument("--run", help="run name; omit to score retrieval only")
@@ -54,6 +57,11 @@ def main(argv: list[str] | None = None) -> int:
         else:
             from .human_grades import agreement
             print(json.dumps(agreement(args.split, args.run, RUNS), indent=2))
+        return 0
+
+    if args.cmd == "serve":
+        import uvicorn
+        uvicorn.run("docs_rag.web:app", host="127.0.0.1", port=args.port)
         return 0
 
     if args.cmd == "index":

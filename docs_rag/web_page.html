@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odoo Accounting docs assistant</title>
+<style>
+  :root { --ink: #1d232b; --muted: #5f6b7a; --line: #dde2e8; --accent: #1f5fbf; --soft: #f4f6f9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+  form { display: flex; gap: 8px; }
+  input { flex: 1; padding: 11px 13px; font: inherit; border: 1px solid var(--line); border-radius: 8px; }
+  input:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+  button { font: inherit; cursor: pointer; }
+  .go { padding: 0 18px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; }
+  .go:disabled { opacity: .55; cursor: wait; }
+  .examples { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .examples button { border: 1px solid var(--line); background: var(--soft); border-radius: 999px; padding: 3px 11px; font-size: 13px; color: var(--muted); }
+  #out { margin-top: 28px; }
+  .answer { white-space: pre-wrap; padding: 16px 18px; border: 1px solid var(--line); border-radius: 10px; }
+  .answer.refused { background: #fff8e6; border-color: #f0d48a; }
+  .cite { border: 0; background: #e6eefb; color: var(--accent); border-radius: 4px; padding: 0 5px; font-size: 13px; font-weight: 600; vertical-align: 1px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 8px 2px 22px; }
+  h2 { font-size: 15px; margin: 0 0 8px; }
+  details { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; }
+  details[open] { background: var(--soft); }
+  details.flash { outline: 2px solid var(--accent); }
+  summary { cursor: pointer; padding: 9px 12px; font-size: 14px; }
+  summary b { color: var(--accent); margin-right: 6px; }
+  .src { white-space: pre-wrap; font-size: 13.5px; padding: 0 14px 12px; margin: 0; }
+  .src a { display: inline-block; margin-top: 8px; color: var(--accent); font-size: 13px; }
+  .err { color: #a3271f; }
+  footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Odoo Accounting docs assistant</h1>
+  <p class="sub">Answers only from the Odoo 20.0 Accounting docs. Every fact is cited; click a number to read the source.
+    If the docs don't say, it says so.</p>
+
+  <form id="f">
+    <input id="q" name="q" placeholder="Ask about invoices, taxes, bank reconciliation..." autocomplete="off" required minlength="3" maxlength="500">
+    <button class="go" id="go">Ask</button>
+  </form>
+  <div class="examples">
+    <button type="button">How do I reset a tax return to draft?</button>
+    <button type="button">How do I give a customer a cash discount for paying early?</button>
+    <button type="button">Can Odoo pay my suppliers in Bitcoin?</button>
+  </div>
+
+  <div id="out"></div>
+
+  <footer>Measured on 30 held-out questions: 83% fully correct, 100% correct or partly correct,
+    no refusals when the docs had the answer, all 6 unanswerable questions refused, $0.48 per 1,000 questions.
+    Docs © Odoo S.A. and contributors, CC BY-SA 4.0.</footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// Answer text is escaped first; only then are [n] markers turned into buttons.
+function renderAnswer(text, cited) {
+  return esc(text).replace(/\[(\d+)\]/g, (m, n) =>
+    cited.has(+n) ? `<button class="cite" data-n="${n}">${n}</button>` : m);
+}
+
+function openSection(n) {
+  const d = $("s" + n);
+  if (!d) return;
+  d.open = true;
+  d.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  d.classList.add("flash");
+  setTimeout(() => d.classList.remove("flash"), 1200);
+}
+
+async function ask(question) {
+  $("go").disabled = true;
+  $("out").innerHTML = '<p class="meta">Searching the docs...</p>';
+  try {
+    const r = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+                                        body: JSON.stringify({ question }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Request failed");
+    const cited = data.sections.filter((s) => s.cited);
+    const cost = data.cost_usd == null ? "" : ` · $${data.cost_usd.toFixed(5)}`;
+    $("out").innerHTML =
+      `<div class="answer${data.refused ? " refused" : ""}">${renderAnswer(data.text, new Set(cited.map((s) => s.n)))}</div>` +
+      `<p class="meta">${data.latency_s.toFixed(1)} s · ${data.tokens[0]} in / ${data.tokens[1]} out tokens${cost}</p>` +
+      (cited.length ? "<h2>Sources cited</h2>" + cited.map((s) =>
+        `<details id="s${s.n}"><summary><b>[${s.n}]</b>${esc(s.title)}</summary>` +
+        `<p class="src">${esc(s.text)}\n<a href="${esc(s.url)}" target="_blank" rel="noopener">Open in the Odoo docs source</a></p></details>`
+      ).join("") : "");
+  } catch (e) {
+    $("out").innerHTML = `<p class="err">${esc(e.message)}</p>`;
+  } finally {
+    $("go").disabled = false;
+  }
+}
+
+$("f").addEventListener("submit", (e) => { e.preventDefault(); ask($("q").value.trim()); });
+document.querySelector(".examples").addEventListener("click", (e) => {
+  if (e.target.tagName !== "BUTTON") return;
+  $("q").value = e.target.textContent;
+  ask($("q").value);
+});
+$("out").addEventListener("click", (e) => { if (e.target.classList.contains("cite")) openSection(e.target.dataset.n); });
+</script>
+</body>
+</html>

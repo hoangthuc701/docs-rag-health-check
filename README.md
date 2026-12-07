@@ -17,6 +17,12 @@ docs had the answer, 6/6 refusals when they did not, every answer cites the docs
 3. A model (Claude Haiku 5.5) answers **only** from those sections, cites each fact as `[n]`,
    and says `I could not find this in the documentation.` when they do not hold the answer.
 
+![Answer with numbered citations; clicking [7] opens the source section](screenshots/answer-with-citations.png)
+
+When the docs don't cover the question, it says so instead of guessing:
+
+![Refusal for a question the docs don't answer](screenshots/refusal.png)
+
 ## How it was measured
 
 - **80 questions** written from the docs, each labeled with the section(s) that hold the answer:
@@ -89,6 +95,7 @@ pip install -r requirements.txt
 cp .env.example .env          # add an API key; any Messages-API or Chat-Completions endpoint works
 python -m docs_rag index
 python -m docs_rag ask "How do I reset a tax return to draft?"
+python -m docs_rag serve                               # web UI on http://127.0.0.1:8000
 python -m docs_rag eval --split dev                    # retrieval only, free
 python -m docs_rag eval --split dev --run mine -k 8    # answers, cached in runs/mine/
 python -m docs_rag judge --split dev --run mine        # LLM grading (JUDGE_* in .env, else LLM_*)
@@ -102,7 +109,7 @@ question, the sections retrieved, the answer and the grade.
 
 ```
 docs_rag/      ingest (chunking), retrieve (BM25 / embeddings / hybrid), answer, scoring,
-               evaluate, judge, human_grades
+               evaluate, judge, human_grades, web (FastAPI UI)
 data/odoo/     source docs (CC BY-SA 4.0, see data/odoo/README.md)
 data/questions dev.jsonl, test.jsonl, draft.jsonl (all 90 drafted questions)
 runs/          v0, v1-hybrid, v2-hybrid-k8 on dev; test-haiku-k8 on test
