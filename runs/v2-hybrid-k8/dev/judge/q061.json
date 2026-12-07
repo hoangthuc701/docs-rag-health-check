@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the six-month (180-day) re-authorization interval matching the reference, and both claims are directly supported by excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 654,
+  "output_tokens": 70
+}

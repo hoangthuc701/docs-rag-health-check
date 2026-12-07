@@ -1,0 +1,23 @@
+{
+  "text": "Yes, you can manually override the Intra-Community Valid checkbox on the contact. Odoo allows this when the automatic VIES check is incorrect, such as when a company was recently created and its VAT is not yet in VIES [1]. The change is logged in the chatter [1].\n\nThe checkbox only appears if the Verify VAT Numbers feature is enabled and the contact's Tax ID is populated with a country different from your company's [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/vat_verification#vies-vat-number-verification"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/vat_verification#vies-vat-number-verification",
+    "accounting/taxes/vat_verification",
+    "accounting/reporting/tax_returns#review",
+    "accounting/get_started/tax_units#fiscal-position",
+    "accounting#vat",
+    "accounting/reporting/tax_returns",
+    "accounting/taxes/B2B_B2C#setting-your-products",
+    "accounting/get_started/tax_units"
+  ],
+  "input_tokens": 3804,
+  "output_tokens": 403,
+  "latency_s": 2.952,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

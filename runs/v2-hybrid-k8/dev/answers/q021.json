@@ -1,0 +1,24 @@
+{
+  "text": "The restrictive audit trail prevents tracked records from being deleted; they can only be cancelled or archived instead [1]. To enable it, go to Accounting > Settings > Configuration, scroll to the Reporting section, and tick Restrictive Audit Trail [1].\n\nTo retire a GL account that already has transactions, you cannot delete it [8]. Instead, open the account, check the Deprecated box in its settings, and click Save, which makes the account unusable [8].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting#audit-trail",
+    "accounting/get_started/chart_of_accounts#deprecated"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting#audit-trail",
+    "accounting/customer_invoices/electronic_invoicing/denmark#immutable-transaction-records",
+    "accounting/reporting/analytic_accounting#analytic-distribution-models~2",
+    "accounting/bank/reconciliation#netting-without-bank-transactions",
+    "accounting/reporting/year_end#closing-a-fiscal-year",
+    "accounting/bank/bank_synchronization#why-is-there-an-error-when-deleting-a-synchronization-in-odoo",
+    "accounting/reporting/customize#closing-entry",
+    "accounting/get_started/chart_of_accounts#deprecated"
+  ],
+  "input_tokens": 3484,
+  "output_tokens": 310,
+  "latency_s": 2.273,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

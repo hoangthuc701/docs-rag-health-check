@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the depreciation is On Hold after Pause, which matches the reference and the cited excerpt, and the resume steps are also supported by the excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1557,
+  "output_tokens": 77
+}

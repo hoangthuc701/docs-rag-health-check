@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/get_started#payment-terms",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/payment_terms#using-payment-terms",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments",
+    "accounting/customer_invoices/payment_terms",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/payments#registering-a-single-payment-for-multiple-customers-or-vendors-batch-payments",
+    "accounting/bank/loans#loan-entries-mechanism"
+  ],
+  "input_tokens": 4389,
+  "output_tokens": 50,
+  "latency_s": 1.889,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

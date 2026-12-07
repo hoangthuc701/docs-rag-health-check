@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the R prefix with the RINV/2025/0004 example and explains that the Dedicated Credit Note Sequence option gives credit notes a separate, independently incrementing sequence, both supported by excerpts [1] and [4].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1628,
+  "output_tokens": 104
+}

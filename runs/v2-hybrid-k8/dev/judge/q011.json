@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly identifies that the Lock Tax Return date must be removed via a lock date exception and points to Accounting > Accounting > Lock Dates, but it explicitly says the docs don't explain how to create the exception, omitting the reference's key facts about who creates it (an Accounting administrator) and choosing who it applies to and for how long.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1407,
+  "output_tokens": 137
+}

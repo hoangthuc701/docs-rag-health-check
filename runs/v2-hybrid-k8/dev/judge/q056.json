@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact from the reference—the server checks once a day and it can take up to 24 hours to change from Draft to Posted—and this is directly supported by the cited excerpt's note.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1041,
+  "output_tokens": 87
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names the Full Months option and correctly states that a start on the 15th still recognizes a full $100 in the first month, matching the reference and the cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1265,
+  "output_tokens": 79
+}

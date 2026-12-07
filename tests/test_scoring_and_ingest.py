@@ -1,5 +1,9 @@
+import pytest
+
 from docs_rag.answer import REFUSAL, parse
+from docs_rag.human_grades import read_sheet
 from docs_rag.ingest import Chunk, clean_block, find_headings
+from docs_rag.judge import parse as judge_parse
 from docs_rag.retrieve import Hit
 from docs_rag.scoring import retrieval_recall, score, summarize
 
@@ -42,6 +46,24 @@ def test_parse_citations_and_refusal():
     assert parse(REFUSAL, hits)[0] is True
     # a cited answer that hedges about missing details is an answer, not a refusal
     assert parse(f"It takes up to 24 hours [1]. For other causes, {REFUSAL.lower()}", hits)[0] is False
+
+
+def test_judge_parse_and_failure_labels():
+    v = judge_parse('Sure.\n{"verdict": "Partial", "unsupported": true, "reason": "misses X"}')
+    assert v == {"verdict": "partial", "unsupported": True, "reason": "misses X"}
+    junk = '{"verdict": "correct", "unsupported": false, "reason": "lists (A, B) \\"ok\\".", "}"}'
+    assert judge_parse(junk) == {"verdict": "correct", "unsupported": False, "reason": 'lists (A, B) "ok".'}
+    with pytest.raises(ValueError):
+        judge_parse('{"verdict": "fine"}')
+    o = score(q(), ["a"], {"refused": False, "cited_ids": ["a"]})
+    o.correct, o.unsupported = "partial", True
+    assert o.failures() == ["answer_partial", "unsupported_claim"]
+
+
+def test_read_human_sheet(tmp_path):
+    p = tmp_path / "sheet.md"
+    p.write_text("## q1\n\nGrade: correct\n\n## q2\n\nGrade: \n\n## q3\nGrade: Wrong\n", encoding="utf-8")
+    assert read_sheet(p) == {"q1": "correct", "q3": "wrong"}
 
 
 def test_headings_and_markup():

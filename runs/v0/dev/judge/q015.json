@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the Import OSS scheme covers goods valued at or below €150, matching the reference, and the cited excerpt explicitly says the same.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 704,
+  "output_tokens": 74
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer says No and that at least two bank or cash accounts are required, matching the reference and the cited excerpt [4] exactly.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 557,
+  "output_tokens": 67
+}

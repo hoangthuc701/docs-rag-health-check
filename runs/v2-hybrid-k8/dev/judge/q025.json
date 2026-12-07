@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same menu path (Accounting > Accounting > Reconcile) as the reference, and its added steps about the Write-Off Entry popup and partial reconciliation are all stated in excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1151,
+  "output_tokens": 96
+}

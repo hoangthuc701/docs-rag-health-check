@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the override is possible via the Intra-Community Valid checkbox and that the change is logged in the chatter, matching the reference and excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1032,
+  "output_tokens": 77
+}

@@ -1,0 +1,23 @@
+{
+  "text": "To use Custom Formula taxes (Python-formula taxes), install the Define Taxes as Python Code (account_python_tax) module [1]. A Custom Formula tax computes the tax amount from a Python expression entered in the Formula field [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/tax_computation#custom-formula"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/tax_computation#custom-formula",
+    "accounting/reporting/customize#report-configuration~2",
+    "accounting/taxes/tax_computation#tax-computation",
+    "accounting/reporting/customize#report-configuration",
+    "accounting/reporting/customize#custom-python-function-engine",
+    "accounting/reporting/customize#tax-tags-engine",
+    "accounting/taxes#extra-taxes",
+    "accounting/taxes/avalara#module-installation"
+  ],
+  "input_tokens": 4427,
+  "output_tokens": 82,
+  "latency_s": 4.433,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

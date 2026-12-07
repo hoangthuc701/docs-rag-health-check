@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same location as the reference (Accounting > Configuration > Settings, Default Accounts section, Gain and Loss accounts), supported by excerpt [2], and the additional mention of the Currencies menu is backed by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1017,
+  "output_tokens": 111
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same key facts as the reference: set the Automation tab to 'Create and validate' (with a model) and assets from vendor bills are posted and running immediately, all supported by excerpts [2] and [3].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1116,
+  "output_tokens": 96
+}

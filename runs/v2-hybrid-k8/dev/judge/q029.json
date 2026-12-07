@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the mutual exclusivity of due date and payment terms and correctly explains ticking 'Show installment dates' to display each installment and due date on the invoice, matching the reference, with citations supported by excerpts 2, 3, and 7.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 2376,
+  "output_tokens": 105
+}

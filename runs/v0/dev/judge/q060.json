@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names the account_python_tax module (Define Taxes as Python Code) as required for Custom Formula taxes, matching the reference, and its extra note about Fixed taxes is stated in excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1150,
+  "output_tokens": 95
+}

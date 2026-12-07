@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names the Full Months option and correctly states that a full $100 is recognized in the first partial month when the start date is the 15th, matching the reference and cited excerpt; the settings path is also supported by the excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1274,
+  "output_tokens": 95
+}

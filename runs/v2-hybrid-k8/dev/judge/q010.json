@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key cannot be viewed again, can only be copied at creation, and advises creating a new key and deleting the old one, matching the reference and cited excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 730,
+  "output_tokens": 82
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer captures the core fact that the Lock Tax Return date must be removed via a lock date exception, but omits who creates it (an Accounting administrator) and where (Accounting > Accounting > Lock Dates), and its step 3 'Click Reset to Draft' is supported by the excerpt's option list.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1102,
+  "output_tokens": 125
+}

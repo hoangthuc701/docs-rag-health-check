@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that payment terms and fixed due dates are mutually exclusive (supported by [3]) and that the Show installment dates checkbox displays each payment and its due date on the invoice (supported by [2]), matching the reference.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1486,
+  "output_tokens": 100
+}

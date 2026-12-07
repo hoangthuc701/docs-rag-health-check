@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer contains the key facts from the reference (set Automatic Currency Rates interval to Daily in Settings, then use Accounting > Review > Unrealized Currencies and click Adjustment Entry), and the extra steps are supported by the cited excerpts [1], [3], [6].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1787,
+  "output_tokens": 121
+}

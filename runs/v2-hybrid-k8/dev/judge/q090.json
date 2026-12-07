@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact that 8.26€ excl. at 21% gives 9.99€ incl. (8.26 × 1.21 = 9.99), matching the reference, and its extra details (quotation result, B2C pricelist route, 1.74€ split) are supported by cited excerpts [1], [3], [7].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 2300,
+  "output_tokens": 130
+}

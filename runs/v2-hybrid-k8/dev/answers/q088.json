@@ -1,0 +1,23 @@
+{
+  "text": "The documentation doesn't name a single best date, but it sets out a timeline. Master data such as the chart of accounts, currencies, journals, taxes, and payment terms should be set up prior to implementation [1]. Opening entries, including open invoices and bills, inventory count, trial balance, and bank transactions, are imported at the time of implementation [1]. It is recommended to practice the process in a test database while running your prior accounting workflows in parallel in case issues arise [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started",
+    "accounting/vendor_bills/deferred_expenses#generate-deferral-entries-on-validation",
+    "accounting/bank/bank_synchronization",
+    "accounting/customer_invoices/deferred_revenues#generate-deferral-entries-on-validation",
+    "accounting/reporting/customize#report-configuration~2",
+    "accounting/customer_invoices/electronic_invoicing/denmark#immutable-transaction-records",
+    "accounting/get_started#final-validation",
+    "accounting/reporting/year_end#fiscal-years"
+  ],
+  "input_tokens": 3611,
+  "output_tokens": 326,
+  "latency_s": 2.972,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

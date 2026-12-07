@@ -1,0 +1,23 @@
+{
+  "text": "Go to Accounting > Review > Annual Report and click New [1]. Enter a Title and, if necessary, update the start and end Dates of the period covered [1]. Then click Save to create a Draft annual report card in the Annual Reports Kanban view [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/annual-report#create-an-annual-report"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/annual-report#create-an-annual-report",
+    "accounting/reporting/annual-report#export-an-annual-report",
+    "accounting/reporting/annual-report#edit-an-annual-report",
+    "accounting/reporting/annual-report",
+    "accounting/reporting/annual-report#additional-content",
+    "accounting/reporting/year_end#annual-closing",
+    "accounting/reporting/year_end#review",
+    "accounting/reporting/year_end#submit"
+  ],
+  "input_tokens": 4012,
+  "output_tokens": 86,
+  "latency_s": 2.196,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

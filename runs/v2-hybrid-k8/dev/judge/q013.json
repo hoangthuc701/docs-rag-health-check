@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names Plaid as the provider supported in the United States, matching the reference, and the claim about changing the default provider when connecting a bank is supported by the cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 922,
+  "output_tokens": 81
+}

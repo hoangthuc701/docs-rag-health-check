@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same two key steps as the reference (set Automatic Currency Rates interval to Daily in Settings, then use Unrealized Currencies report and Adjustment Entry button), with extra details supported by the cited excerpts.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1686,
+  "output_tokens": 102
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The PAIN.001.001.09 default is correct and supported, but the answer hedges that the docs don't say whether methods can be mixed, when the reference states clearly that all payments in a batch must share one method; the Ponto excerpt's 'same Payment Method' instruction supports that answer and was not used to state it.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1678,
+  "output_tokens": 328
+}

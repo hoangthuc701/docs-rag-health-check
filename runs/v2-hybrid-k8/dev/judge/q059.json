@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same key fact as the reference (Automation tab, Create and validate, assets from bills/journal items are posted and running immediately), and its extra claims about the Deferred Expense Model and Create in draft are backed by excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1197,
+  "output_tokens": 106
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that groups are assigned automatically from the code so account 131200 falls into group 131000, matching the reference, and the extra note about manually assigning a group via the Group field is supported by the cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 698,
+  "output_tokens": 93
+}

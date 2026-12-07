@@ -1,0 +1,25 @@
+{
+  "text": "Registering 8.26€ without tax at 21% gives a tax-included total of 9.99€, because 8.26€ × 1.21 = 9.99€ [3]. This matches the default quotation result of 8.26€ + 1.73€ = 9.99€ [1]. To get 10€ tax-included, the excerpts describe creating a B2C pricelist and a B2C fiscal position, with the product's B2C price set at 10€ [1][7]. Alternatively, a 10€ tax-included price splits into 8.26€ plus 1.74€ tax [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/B2B_B2C",
+    "accounting/taxes/B2B_B2C#test-by-creating-a-quotation",
+    "accounting/taxes/B2B_B2C#setting-your-products"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/B2B_B2C#test-by-creating-a-quotation",
+    "accounting/taxes/tax_computation#tax-excluded-included-toggle",
+    "accounting/taxes/B2B_B2C",
+    "accounting/get_started/multi_currency#bank-transactions",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2",
+    "accounting/get_started/avg_price_valuation#anglo-saxon-accounting",
+    "accounting/taxes/B2B_B2C#setting-your-products",
+    "accounting/reporting/tax_returns"
+  ],
+  "input_tokens": 4906,
+  "output_tokens": 549,
+  "latency_s": 4.066,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

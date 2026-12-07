@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states yes and names the Group Payments option as the way to combine payments into one, matching the reference, and its steps are all supported by excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1127,
+  "output_tokens": 75
+}

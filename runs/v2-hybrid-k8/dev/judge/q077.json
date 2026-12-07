@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that cancelling a loan deletes all entries even if already posted, matching the reference and the cited excerpt exactly.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 674,
+  "output_tokens": 165
+}

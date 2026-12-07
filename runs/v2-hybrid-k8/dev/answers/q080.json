@@ -1,0 +1,23 @@
+{
+  "text": "No, you cannot make an internal transfer with only one bank account. At least two bank or cash accounts are needed to make internal transfers [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/internal_transfers"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/internal_transfers",
+    "accounting/bank/internal_transfers#configuration",
+    "accounting/bank/internal_transfers#register-an-internal-transfer-from-one-bank-to-another",
+    "accounting/bank/reconciliation_models#internal-transfers",
+    "accounting/payments/batch#create-a-bank-account",
+    "accounting/get_started#contact-banks-and-bank-accounts",
+    "accounting/payments/sepa_payments#registering-payments",
+    "accounting/get_started/multi_currency#chart-of-accounts"
+  ],
+  "input_tokens": 3008,
+  "output_tokens": 46,
+  "latency_s": 1.406,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

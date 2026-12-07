@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly gives PAIN.001.001.09 as the default, but it hedges on whether checks and SEPA can be mixed, where the reference clearly says all payments in a batch must use the same payment method.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1440,
+  "output_tokens": 94
+}

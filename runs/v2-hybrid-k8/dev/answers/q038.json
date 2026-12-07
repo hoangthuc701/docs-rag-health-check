@@ -1,0 +1,24 @@
+{
+  "text": "If the sales journal already has a posted entry, you cannot turn the feature off. Once you post an entry in a restricted journal, you cannot disable the feature anymore [1][7].\nThe documentation only states this restriction applies after posting, and it does not describe how to disable the option beforehand [1][7].\nThe option is in Accounting > Configuration > Journals, on the Advanced Settings tab of the sales journal [1].\nIf you have not posted any entries yet, check that setting now [1][7].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash",
+    "accounting/get_started/journals"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash",
+    "accounting/reporting/data_inalterability#inalterability-features",
+    "accounting/reporting/data_inalterability#report-download",
+    "accounting/reporting/data_inalterability",
+    "accounting/reporting/data_inalterability#secure-entries-wizard",
+    "accounting/get_started/chart_of_accounts#allow-reconciliation",
+    "accounting/get_started/journals",
+    "accounting/get_started/cheat_sheet#journal-entries~3"
+  ],
+  "input_tokens": 3880,
+  "output_tokens": 610,
+  "latency_s": 4.922,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

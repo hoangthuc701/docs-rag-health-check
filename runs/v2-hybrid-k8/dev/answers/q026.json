@@ -1,0 +1,23 @@
+{
+  "text": "By default, groups are handled automatically based on the account code, so a new account 131200 is part of the group 131000 [1]. You can instead set a specific group in the Group field under View [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/chart_of_accounts#account-groups"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started/chart_of_accounts#account-groups",
+    "accounting/get_started/chart_of_accounts#create-account-groups-manually",
+    "accounting/get_started/chart_of_accounts#configuration-of-an-account",
+    "accounting/reporting/customize#closing-entry",
+    "accounting/get_started/consolidation#account-merging",
+    "accounting/bank/internal_transfers#configuration",
+    "accounting/reporting/customize#group-lines",
+    "accounting/vendor_bills/assets#asset-account"
+  ],
+  "input_tokens": 3269,
+  "output_tokens": 59,
+  "latency_s": 1.494,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

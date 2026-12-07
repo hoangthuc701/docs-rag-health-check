@@ -11,7 +11,10 @@
     "refused when docs have no answer": "90.0%",
     "refused although docs answer it": "2.5%",
     "answers citing >=1 gold section": "97.4%",
-    "citations that point to gold": "83.0%",
+    "citations that point to gold": "84.9%",
+    "answer correct (judge)": "82.5%",
+    "answer correct or partial": "97.5%",
+    "answers with unsupported claims": "0.0%",
     "model": "occ/claude-haiku-5-5",
     "latency p50": "2.36 s",
     "tokens per question (in/out)": "2427 / 214",
@@ -25,7 +28,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": [
         "citation_off_gold"
       ]
@@ -37,10 +41,12 @@
       "refused": true,
       "cited": 0,
       "cited_ok": 0,
-      "correct": null,
+      "correct": "wrong",
+      "unsupported": false,
       "failures": [
         "retrieval_miss",
-        "wrong_refusal"
+        "wrong_refusal",
+        "answer_wrong"
       ]
     },
     {
@@ -51,6 +57,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -60,7 +67,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -70,9 +78,11 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "partial",
+      "unsupported": false,
       "failures": [
-        "retrieval_miss"
+        "retrieval_miss",
+        "answer_partial"
       ]
     },
     {
@@ -82,7 +92,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -92,7 +103,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -102,7 +114,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -112,9 +125,11 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "partial",
+      "unsupported": false,
       "failures": [
-        "retrieval_miss"
+        "retrieval_miss",
+        "answer_partial"
       ]
     },
     {
@@ -124,7 +139,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -134,7 +150,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -144,7 +161,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -154,7 +172,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 2,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -164,8 +183,11 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
-      "failures": []
+      "correct": "partial",
+      "unsupported": false,
+      "failures": [
+        "answer_partial"
+      ]
     },
     {
       "id": "q029",
@@ -174,7 +196,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 2,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -185,6 +208,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -194,7 +218,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 2,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -204,7 +229,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -215,6 +241,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -224,7 +251,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -234,7 +262,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -244,7 +273,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -255,6 +285,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -265,6 +296,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -273,11 +305,10 @@
       "recall": 1.0,
       "refused": false,
       "cited": 2,
-      "cited_ok": 1,
-      "correct": null,
-      "failures": [
-        "citation_off_gold"
-      ]
+      "cited_ok": 2,
+      "correct": "correct",
+      "unsupported": false,
+      "failures": []
     },
     {
       "id": "q046",
@@ -286,7 +317,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": [
         "citation_off_gold"
       ]
@@ -298,7 +330,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -308,7 +341,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -318,9 +352,11 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "partial",
+      "unsupported": false,
       "failures": [
-        "retrieval_miss"
+        "retrieval_miss",
+        "answer_partial"
       ]
     },
     {
@@ -330,7 +366,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -340,7 +377,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -350,10 +388,12 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "partial",
+      "unsupported": false,
       "failures": [
         "retrieval_miss",
-        "citation_off_gold"
+        "citation_off_gold",
+        "answer_partial"
       ]
     },
     {
@@ -364,6 +404,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -374,6 +415,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -384,6 +426,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -393,7 +436,8 @@
       "refused": false,
       "cited": 3,
       "cited_ok": 2,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": [
         "citation_off_gold"
       ]
@@ -406,6 +450,7 @@
       "cited": 0,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": []
     },
     {
@@ -415,7 +460,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -425,7 +471,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -435,7 +482,8 @@
       "refused": false,
       "cited": 3,
       "cited_ok": 2,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": [
         "citation_off_gold"
       ]
@@ -447,7 +495,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -457,7 +506,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": [
         "citation_off_gold"
       ]
@@ -469,7 +519,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -480,6 +531,7 @@
       "cited": 1,
       "cited_ok": 0,
       "correct": null,
+      "unsupported": null,
       "failures": [
         "no_refusal"
       ]
@@ -491,7 +543,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -501,7 +554,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 2,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -511,7 +565,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -521,10 +576,12 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 0,
-      "correct": null,
+      "correct": "partial",
+      "unsupported": false,
       "failures": [
         "retrieval_miss",
-        "citation_off_gold"
+        "citation_off_gold",
+        "answer_partial"
       ]
     },
     {
@@ -534,7 +591,8 @@
       "refused": false,
       "cited": 1,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": []
     },
     {
@@ -544,7 +602,8 @@
       "refused": false,
       "cited": 2,
       "cited_ok": 1,
-      "correct": null,
+      "correct": "correct",
+      "unsupported": false,
       "failures": [
         "citation_off_gold"
       ]

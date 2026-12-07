@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly identifies the Automation tab and 'Create and validate' option with the model requirement, but hedges that the docs don't confirm an asset record is created, whereas the reference states assets from vendor bills are posted and running immediately; the hedge is not supported by the excerpt's negative, so it's a missing clear conclusion rather than a contradiction.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 986,
+  "output_tokens": 141
+}

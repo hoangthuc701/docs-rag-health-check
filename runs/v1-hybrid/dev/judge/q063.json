@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly gives the default PAIN.001.001.09 format but fails to answer the mixing question, which the reference answers clearly (no, same payment method required), saying the excerpts don't say.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1266,
+  "output_tokens": 97
+}

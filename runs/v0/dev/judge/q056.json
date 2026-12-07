@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact from the reference (server checks once a day, up to 24 hours to change from Draft to Posted), citing excerpt [1] which supports it, and the extra note about 'Create in draft' is accurately supported by excerpt [3].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1302,
+  "output_tokens": 107
+}

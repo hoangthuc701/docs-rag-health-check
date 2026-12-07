@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly describes the Unrealized Currencies report and Adjustment Entry button, but it fails to give the key fact that Settings > Currencies' Automatic Currency Rates Interval should be set to Daily, instead saying the docs don't confirm the frequency.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1450,
+  "output_tokens": 114
+}

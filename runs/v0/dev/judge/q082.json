@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names Belgium, France, and Italy as countries where tax carryover is on by default, matching the reference and the cited excerpt that states this directly.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 916,
+  "output_tokens": 74
+}

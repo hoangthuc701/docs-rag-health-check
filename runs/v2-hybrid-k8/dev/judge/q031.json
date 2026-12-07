@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same key facts as the reference: set a date in the Lock Everything field under Accounting > Accounting > Lock Dates to limit retrieval, and the lock blocks modifying and posting entries on or before that date, all supported by cited excerpts [2], [4], and [8].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 2448,
+  "output_tokens": 126
+}

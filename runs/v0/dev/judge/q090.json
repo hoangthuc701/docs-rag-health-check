@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that 8.26 × 1.21 = 9.99 (matching the reference) and explains the tax-excluded registration cause, with each claim backed by excerpt [1] or the B2C pricelist steps in [2][3].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 2286,
+  "output_tokens": 105
+}

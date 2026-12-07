@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the reference location (Accounting > Configuration > Settings, Default Accounts section, Gain and Loss accounts) and it is supported by excerpt [2]; the additional mention of the Currencies page is supported by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1023,
+  "output_tokens": 112
+}

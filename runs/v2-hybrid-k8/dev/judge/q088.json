@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The assistant says the docs don't name a single best date, which hedges where the reference gives a clear answer (end of fiscal year is easiest; mid tax period is discouraged because it complicates tax filing), and it omits both points, though the cited excerpt doesn't contradict them and the content it gives is accurate.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1368,
+  "output_tokens": 124
+}

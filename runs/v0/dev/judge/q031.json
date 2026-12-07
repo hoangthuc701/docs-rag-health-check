@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly describes what a Lock Everything date does and where to set it, but it fails to state the key fact that setting that date limits what the first bank sync retrieves, saying the docs don't say, which hedges where the reference gives a clear answer; the cited excerpts indeed do not mention this link, so the answer is faithful to its sources.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1248,
+  "output_tokens": 134
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact from the reference (daily server check, up to 24 hours to go from Draft to Posted), which is directly supported by excerpt [1]; the extra hedge about other causes is not a contradiction.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1100,
+  "output_tokens": 101
+}

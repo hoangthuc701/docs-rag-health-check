@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same key facts as the reference: enable Affect Base of Subsequent Taxes on the ecotax, drag it above the VAT in the Taxes list, and line order does not matter; all claims are backed by cited excerpts [1] and [5].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1833,
+  "output_tokens": 115
+}

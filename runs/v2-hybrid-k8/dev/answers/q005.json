@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/get_started/tax_units",
+    "accounting/get_started/tax_units#configuration",
+    "accounting/get_started/tax_units#tax-report",
+    "accounting/taxes/tax_computation#group-of-taxes",
+    "accounting/taxes/tax_computation#custom-formula",
+    "accounting/taxes/B2B_B2C#avoid-changing-every-sale-order",
+    "accounting/taxes",
+    "accounting/get_started/tax_units#fiscal-position"
+  ],
+  "input_tokens": 2608,
+  "output_tokens": 13,
+  "latency_s": 1.856,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

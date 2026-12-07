@@ -1,0 +1,23 @@
+{
+  "text": "Every six months (180 days), the connection between a bank account and Ponto must be re-authorized via the Ponto website. [2] Failure to do so will result in synchronization stopping for those accounts. [2]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/bank_synchronization/ponto#why-has-the-authorization-expired"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/bank_synchronization/ponto#connection-with-odoo",
+    "accounting/bank/bank_synchronization/ponto#why-has-the-authorization-expired",
+    "accounting/bank/bank_synchronization#troubleshooting",
+    "accounting/bank/bank_synchronization/ponto#troubleshooting",
+    "accounting/bank/bank_synchronization#third-party-providers",
+    "accounting/bank/bank_synchronization/ponto",
+    "accounting/bank/bank_synchronization#synchronization-errors-or-disconnections",
+    "accounting/bank/bank_synchronization/ponto#ponto-account-creation"
+  ],
+  "input_tokens": 2048,
+  "output_tokens": 67,
+  "latency_s": 4.52,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

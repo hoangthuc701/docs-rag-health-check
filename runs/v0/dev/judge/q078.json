@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key fact that mandates are automatically closed 36 months after the last collection, matching the reference and supported by excerpt [1]; the added validity-date point is supported by excerpt [4].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1474,
+  "output_tokens": 91
+}

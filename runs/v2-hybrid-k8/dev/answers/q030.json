@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/customer_invoices/snailmail#pricing",
+    "accounting/customer_invoices/snailmail#sending-invoices-by-post",
+    "accounting/customer_invoices/snailmail#configuration",
+    "accounting/taxes/B2B_B2C#introduction",
+    "accounting/customer_invoices/snailmail",
+    "accounting/taxes/B2B_B2C",
+    "accounting/get_started/avg_price_valuation#anglo-saxon-accounting",
+    "accounting/get_started/avg_price_valuation#on-product-return"
+  ],
+  "input_tokens": 4127,
+  "output_tokens": 40,
+  "latency_s": 1.669,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,23 @@
+{
+  "text": "According to the documentation, a loan can be cancelled, and in that case all entries will be deleted even if they were already posted [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/loans#closing-a-loan"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/loans#closing-a-loan",
+    "accounting/bank/loans#loan-entries-mechanism",
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/get_started/cheat_sheet#journal-entries~2",
+    "accounting/payments/follow_up#invoice-follow-ups",
+    "accounting/reporting/year_end#current-year-earnings",
+    "accounting/vendor_bills/deferred_expenses#generate-grouped-deferral-entries-manually"
+  ],
+  "input_tokens": 4528,
+  "output_tokens": 41,
+  "latency_s": 1.51,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

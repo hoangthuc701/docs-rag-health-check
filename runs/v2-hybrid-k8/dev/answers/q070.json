@@ -1,0 +1,24 @@
+{
+  "text": "To turn on SEPA Credit Transfer, go to Accounting > Configuration > Settings, and under Vendor Payments, activate SEPA Credit Transfer (SCT) [2]. Then, in Configuration > Journals, open your bank journal and add SEPA Credit Transfer under Outgoing Payments if it isn't there [2].\n\nTo push the payment to the bank through Ponto:\n\n1. Confirm the vendor's bank account is marked as trusted and the Account Online Payment module is installed [1].\n2. Go to Accounting > Vendors > Payments, select the bank journal and SEPA Credit Transfer, enter the Vendor Bank Account, and click Confirm [1].\n3. Go to Accounting > Vendors > Batch Payments, create a batch with the same journal and payment method, and add the payment as a line [1].\n4. Click Initiate Payment to connect to Ponto, then follow the steps to sign the payment [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/sepa_payments#configuration-2",
+    "accounting/bank/bank_synchronization/ponto#vendor-payments-with-ponto"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/bank_synchronization/ponto#vendor-payments-with-ponto",
+    "accounting/payments/sepa_payments#configuration-2",
+    "accounting/payments/sepa_payments#registering-payments",
+    "accounting/get_started#contact-banks-and-bank-accounts",
+    "accounting/payments/sepa_payments",
+    "accounting/payments/batch#configuration",
+    "accounting/payments/sepa_payments#iso-20022",
+    "accounting/bank/bank_synchronization/ponto#connection-with-odoo"
+  ],
+  "input_tokens": 3228,
+  "output_tokens": 496,
+  "latency_s": 3.369,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

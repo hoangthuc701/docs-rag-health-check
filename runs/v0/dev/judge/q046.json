@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states CABA is the short code of the Cash Basis Taxes journal whose entries are named with it by default, matching the reference and cited excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 963,
+  "output_tokens": 78
+}

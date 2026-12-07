@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states payment terms and fixed due date are mutually exclusive (cited [4]) and that ticking Show installment dates displays each installment and due date on the invoice (cited [2][3]), matching the reference's key facts with accurate citations.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1752,
+  "output_tokens": 104
+}

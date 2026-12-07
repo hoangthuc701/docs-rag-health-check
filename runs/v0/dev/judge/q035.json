@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that a negative number of days in a follow-up level sends a reminder before the due date, matching the reference, and the quoted tip appears verbatim in excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1178,
+  "output_tokens": 83
+}

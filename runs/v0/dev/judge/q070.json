@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer covers activating SCT under Vendor Payments, adding it to the bank journal's outgoing payments, creating the payment, adding it to a batch, and clicking Initiate Payment to connect to Ponto and sign, all matching the reference and cited excerpts. The added prerequisite about trusted bank accounts and the module is stated in excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1637,
+  "output_tokens": 144
+}

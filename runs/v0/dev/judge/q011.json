@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly identifies the Lock Tax Return date must be removed via a lock date exception, which matches the reference, but it explicitly says it could not find how to create the exception, omitting the reference's key steps (Accounting > Lock Dates, administrator, who it applies to and duration). The cited excerpt does contain the Reset to Draft path and lock date note, so its claims are supported.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1140,
+  "output_tokens": 152
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer gives the same path (Accounting > Accounting > Reconcile) as the reference and its steps and write-off options are all supported by excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1203,
+  "output_tokens": 77
+}

@@ -1,0 +1,23 @@
+{
+  "text": "The default invoice number uses the format INV/year/incrementing-number, for example INV/2025/00001 [2]. It restarts from 00001 each year [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/sequence"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/sequence#changing-the-default-sequence",
+    "accounting/customer_invoices/sequence",
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/reporting/intrastat#default-transaction-codes-invoice-and-refund",
+    "accounting/taxes/avalara/avatax_use#avatax-synchronization",
+    "accounting/vendor_bills/sequence#changing-the-default-sequence",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/vendor_bills/sequence"
+  ],
+  "input_tokens": 2928,
+  "output_tokens": 152,
+  "latency_s": 2.249,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

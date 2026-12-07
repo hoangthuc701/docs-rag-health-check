@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/reporting/year_end#current-year-earnings",
+    "accounting#retained-earnings",
+    "accounting/reporting/year_end#manual-journal-entry",
+    "accounting/reporting/year_end#appropriation-current-year-earnings-accounts",
+    "accounting/customer_invoices/deferred_revenues#generate-deferral-entries-on-validation",
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/get_started/multi_currency#exchange-difference-entries",
+    "accounting/customer_invoices/deferred_revenues"
+  ],
+  "input_tokens": 4125,
+  "output_tokens": 196,
+  "latency_s": 2.138,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

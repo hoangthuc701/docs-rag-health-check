@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key facts: set a date in the Lock Everything field under Accounting > Accounting > Lock Dates to limit the first sync, and that the lock blocks modifications and posting on or before that date, all supported by excerpts [2] and [4].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1841,
+  "output_tokens": 242
+}

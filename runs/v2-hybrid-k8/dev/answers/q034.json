@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/vendor_bills#self-billing",
+    "accounting/payments/sepa_payments#registering-payments",
+    "accounting/vendor_bills",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/customer_invoices/electronic_invoicing#vendor-bills-reception-in-documents",
+    "accounting/vendor_bills/invoice_digitization#upload-via-email-alias",
+    "accounting/payments/pay_checks#pay-a-vendor-bill",
+    "accounting/vendor_bills#automatically"
+  ],
+  "input_tokens": 3705,
+  "output_tokens": 13,
+  "latency_s": 1.243,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

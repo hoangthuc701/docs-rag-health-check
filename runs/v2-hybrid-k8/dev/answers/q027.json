@@ -1,0 +1,24 @@
+{
+  "text": "Create the ecotax with its amount and enable **Affect Base of Subsequent Taxes** in its Advanced Options [5]. In Accounting > Configuration > Taxes, drag the ecotax above the 21% VAT so it is computed first, matching the Belgian formula (price + ecotax) x sales tax [5][1]. The 21% VAT's base must also be affected by preceding taxes for the ecotax to be added to its base [1]. Which tax you add first on the invoice line does not matter, because the computation order depends only on the order in the Taxes list [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes#extra-taxes",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2",
+    "accounting/taxes/B2B_B2C#setting-the-b2c-fiscal-position",
+    "accounting/reporting/tax_returns#vat-report",
+    "accounting/taxes/avalara/avatax_use#fixed-price-discounts",
+    "accounting/taxes#extra-taxes",
+    "accounting/reporting/tax_returns",
+    "accounting/taxes/B2B_B2C",
+    "accounting/taxes/tax_computation#tax-excluded-included-toggle"
+  ],
+  "input_tokens": 4419,
+  "output_tokens": 709,
+  "latency_s": 4.542,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

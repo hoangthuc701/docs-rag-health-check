@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer hedges that the excerpts don't name a best time and misses the reference's key guidance (end of fiscal year is easiest, mid tax period is discouraged), though the facts it does state are accurately drawn from excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1370,
+  "output_tokens": 264
+}

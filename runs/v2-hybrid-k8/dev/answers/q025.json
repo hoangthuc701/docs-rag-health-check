@@ -1,0 +1,23 @@
+{
+  "text": "Go to Accounting > Accounting > Reconcile and select the journal items that debit or credit the receivable and payable accounts for the debts to be netted, then click Reconcile [2]. If the debts don't balance perfectly, a Write-Off Entry popup appears where you can allow partials, use a reconciliation model to write off the balance, or manually choose an account [2]. Once matched, the balance is removed from the partner ledger [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/reconciliation#netting-without-bank-transactions"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started#open-invoices-and-bills",
+    "accounting/bank/reconciliation#netting-without-bank-transactions",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/payments#reconciling-payments-with-bank-transactions",
+    "accounting/payments#registering-payments-not-tied-to-an-invoice-or-bill",
+    "accounting/payments#for-a-single-invoice-or-bill",
+    "accounting/bank/reconciliation#possible-actions"
+  ],
+  "input_tokens": 4636,
+  "output_tokens": 143,
+  "latency_s": 1.727,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

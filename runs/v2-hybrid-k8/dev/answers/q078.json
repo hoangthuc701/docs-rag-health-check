@@ -1,0 +1,23 @@
+{
+  "text": "Yes, mandates are automatically closed 36 months after the date of the last collection [1]. Closed or revoked mandates cannot be reactivated [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/sepa_payments#closing-or-revoking-a-mandate"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/sepa_payments#closing-or-revoking-a-mandate",
+    "accounting/payments/sepa_payments#mandates",
+    "accounting/payments/sepa_payments#creating-mandates",
+    "accounting/payments/sepa_payments",
+    "accounting/payments/sepa_payments#processing-sdd-payments",
+    "accounting/payments/sepa_payments#configuration",
+    "accounting/payments/batch#configuration",
+    "accounting/payments/sepa_payments#sdd-rejections"
+  ],
+  "input_tokens": 3584,
+  "output_tokens": 52,
+  "latency_s": 1.515,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

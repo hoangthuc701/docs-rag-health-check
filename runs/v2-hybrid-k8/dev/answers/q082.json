@@ -1,0 +1,23 @@
+{
+  "text": "The tax carryover feature is activated by default in countries where it is required, such as Belgium, France, and Italy. [1]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/tax_carryover"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/tax_carryover",
+    "accounting/taxes#default-taxes",
+    "accounting/taxes#cash-basis",
+    "accounting/payments/sepa_payments",
+    "accounting/reporting/tax_returns#review",
+    "accounting/taxes/fiscal_positions",
+    "accounting/taxes#tax-mapping",
+    "accounting/taxes#activate-pre-configured-taxes"
+  ],
+  "input_tokens": 3711,
+  "output_tokens": 40,
+  "latency_s": 1.638,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

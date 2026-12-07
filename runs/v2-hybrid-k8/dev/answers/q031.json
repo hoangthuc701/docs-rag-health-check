@@ -1,0 +1,25 @@
+{
+  "text": "1. To limit how far back bank sync retrieves transactions, go to Accounting > Accounting > Lock Dates and set a date in the Lock Everything field [2].\n2. Without transactions in the journal, all available past transactions are retrieved, so this date is what restricts that period [2].\n3. A Lock Everything date prevents changes to posted journal entries dated on or before it, and prevents posting new entries on or before it [4].\n4. Setting it to the last day of the closed fiscal year is good practice [8].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/bank_synchronization#first-synchronization",
+    "accounting/reporting/year_end#lock-everything-date",
+    "accounting/reporting/year_end#closing-a-fiscal-year"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/year_end#lock-date-exception",
+    "accounting/bank/bank_synchronization#first-synchronization",
+    "accounting/bank/bank_synchronization#why-are-no-transactions-visible",
+    "accounting/reporting/year_end#lock-everything-date",
+    "accounting/get_started#opening-bank-and-credit-card-transactions",
+    "accounting/bank/transactions#duplicate-transactions",
+    "accounting/reporting/tax_returns#tax-return-lock-date",
+    "accounting/reporting/year_end#closing-a-fiscal-year"
+  ],
+  "input_tokens": 3645,
+  "output_tokens": 575,
+  "latency_s": 3.751,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names the Define Taxes as Python Code (account_python_tax) module, matching the reference, and this is directly stated in cited excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1083,
+  "output_tokens": 76
+}

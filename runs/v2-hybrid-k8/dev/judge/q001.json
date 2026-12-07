@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer confirms the manual override of the Intra-Community Valid field and that it is logged in the chatter, matching the reference, and all claims are backed by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1097,
+  "output_tokens": 82
+}

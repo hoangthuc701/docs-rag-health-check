@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly explains the restrictive audit trail and how to enable it, both supported by excerpt [1]. However, it says it could not find how to retire an account with transactions, whereas the reference gives a clear answer: tick Deprecated.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1041,
+  "output_tokens": 250
+}

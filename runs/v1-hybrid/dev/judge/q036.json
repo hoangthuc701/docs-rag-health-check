@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the default format INV/year/incrementing-number with example INV/2025/00001 and yearly restart to 00001, all matching the reference and cited excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 699,
+  "output_tokens": 83
+}

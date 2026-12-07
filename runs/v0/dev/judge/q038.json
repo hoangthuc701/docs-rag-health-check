@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that once an entry is posted in a restricted journal the feature cannot be disabled and secured entries cannot be edited, matching the reference and the cited warning; the added note about before-posting is a hedge but the core facts are all present and accurate.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 867,
+  "output_tokens": 111
+}

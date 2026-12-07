@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer fails to state the default format INV/year/number and the yearly reset as clear facts, hedging instead, though its claims about yearly periodicity are supported by the cited excerpt (which says the periodicity is every year and changes to monthly when the month is added, though the excerpt does not explicitly say the default is yearly).",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 813,
+  "output_tokens": 129
+}

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that the fiscal position earlier in the sequence is applied when multiple positions' conditions are met simultaneously, which matches the reference and is directly backed by the cited excerpt's Important note and example.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1024,
+  "output_tokens": 93
+}

@@ -1,0 +1,25 @@
+{
+  "text": "The excerpts do not explicitly say whether check and SEPA payments can be mixed in one vendor batch. The only related guidance is the Ponto workflow, which says to select the same bank journal and payment method when creating a batch [7]. For the export format, Odoo's SEPA XML files use PAIN.001.001.09 by default [3]. You can change the format in the bank journal under the Outgoing Payments tab, in the XML Format field [6]. Note that PAIN.001.001.03 is being deprecated in November 2026 [6].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/bank_synchronization/ponto#vendor-payments-with-ponto",
+    "accounting/payments/sepa_payments#export-xml-files",
+    "accounting/payments/sepa_payments#pain-version"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/batch#configuration",
+    "accounting/payments/sepa_payments#processing-sdd-payments",
+    "accounting/payments/sepa_payments#export-xml-files",
+    "accounting/payments/batch",
+    "accounting/payments/sepa_payments#registering-payments",
+    "accounting/payments/sepa_payments#pain-version",
+    "accounting/bank/bank_synchronization/ponto#vendor-payments-with-ponto",
+    "accounting/payments#registering-a-single-payment-for-multiple-customers-or-vendors-batch-payments"
+  ],
+  "input_tokens": 3192,
+  "output_tokens": 590,
+  "latency_s": 5.273,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

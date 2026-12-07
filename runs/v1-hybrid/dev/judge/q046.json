@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer identifies the CABA journal as the Cash Basis Taxes journal with CABA short code default naming, matching the reference, and its extra claims (enabling Cash Basis in settings, extra entry on reconciliation) are supported by cited excerpts [1] and [4].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1347,
+  "output_tokens": 127
+}

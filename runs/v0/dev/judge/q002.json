@@ -1,0 +1,7 @@
+{
+  "verdict": "wrong",
+  "unsupported": false,
+  "reason": "refused although the docs answer it",
+  "judge_model": "rule",
+  "judge_version": "j1"
+}

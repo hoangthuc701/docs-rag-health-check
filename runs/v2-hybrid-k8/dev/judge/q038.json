@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that once an entry is posted in the restricted journal the feature cannot be disabled, matching the reference, and its claims are backed by excerpts [1] and [7]; the path Accounting > Configuration > Journals with the Advanced Settings tab is also in excerpt [1]. It does not mention that secured entries cannot be edited, a minor omission, but the core point is present.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1821,
+  "output_tokens": 163
+}

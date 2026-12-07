@@ -38,6 +38,7 @@ class Outcome:
     cited: int = 0  # number of distinct chunks cited
     cited_ok: int = 0  # of those, how many are gold / also_ok
     correct: str | None = None  # judge or human verdict: correct | partial | wrong
+    unsupported: bool | None = None  # judge: a claim not backed by the excerpt it cites
 
     @property
     def answerable(self) -> bool:
@@ -61,6 +62,8 @@ class Outcome:
                 out.append("citation_off_gold")
         if self.correct in ("wrong", "partial"):
             out.append(f"answer_{self.correct}")
+        if self.unsupported:
+            out.append("unsupported_claim")
         return out
 
 
@@ -78,17 +81,17 @@ def pct(n: float, d: float) -> str:
     return f"{100 * n / d:.1f}%" if d else "—"
 
 
-def summarize(outs: list[Outcome]) -> dict[str, str]:
+def summarize(outs: list[Outcome], k: int = 5) -> dict[str, str]:
     """One row of the results table."""
     ans = [o for o in outs if o.answerable]
     una = [o for o in outs if not o.answerable]
     rows = {
         "questions": f"{len(outs)} ({len(ans)} answerable, {len(una)} unanswerable)",
-        "recall@5": pct(sum(o.recall for o in ans), len(ans)),
-        "recall@5 single": pct(sum(o.recall for o in ans if o.kind == "single"),
-                               sum(o.kind == "single" for o in ans)),
-        "recall@5 multi": pct(sum(o.recall for o in ans if o.kind == "multi"),
-                              sum(o.kind == "multi" for o in ans)),
+        f"recall@{k}": pct(sum(o.recall for o in ans), len(ans)),
+        f"recall@{k} single": pct(sum(o.recall for o in ans if o.kind == "single"),
+                                  sum(o.kind == "single" for o in ans)),
+        f"recall@{k} multi": pct(sum(o.recall for o in ans if o.kind == "multi"),
+                                 sum(o.kind == "multi" for o in ans)),
     }
     ran = [o for o in outs if o.refused is not None]
     if ran:
@@ -106,4 +109,5 @@ def summarize(outs: list[Outcome]) -> dict[str, str]:
         if judged:
             rows["answer correct (judge)"] = pct(sum(o.correct == "correct" for o in judged), len(judged))
             rows["answer correct or partial"] = pct(sum(o.correct != "wrong" for o in judged), len(judged))
+            rows["answers with unsupported claims"] = pct(sum(bool(o.unsupported) for o in judged), len(judged))
     return rows

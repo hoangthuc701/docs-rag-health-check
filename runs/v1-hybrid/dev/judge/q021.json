@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly explains the Restrictive Audit Trail and its setting path, but it omits the reference's key fact that an account with transactions can't be deleted and should be deprecated, saying the docs don't cover it.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1056,
+  "output_tokens": 260
+}

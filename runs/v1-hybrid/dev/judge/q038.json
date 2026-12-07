@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that once an entry is posted in a restricted journal the feature cannot be disabled, matching the reference, and its extra note about pre-posting changes is hedged rather than contradictory and is grounded in the excerpt's warning.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 885,
+  "output_tokens": 101
+}

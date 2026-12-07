@@ -1,0 +1,23 @@
+{
+  "text": "Odoo Enterprise users with a valid subscription get free credits to test IAP features before buying more for the database [1]. The excerpts do not state how many free credits they receive.",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills/invoice_digitization#pricing"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/invoice_digitization#pricing",
+    "accounting/taxes/avalara#in-app-purchase-credits",
+    "accounting/vendor_bills/invoice_digitization",
+    "accounting/vendor_bills/invoice_digitization#configuration",
+    "accounting/vendor_bills/invoice_digitization#digitization-and-data-recognition-with-ai",
+    "accounting/vendor_bills/invoice_digitization#purchase-order-matching",
+    "accounting/vendor_bills#automatically",
+    "accounting/taxes/avalara#available-integrations"
+  ],
+  "input_tokens": 2985,
+  "output_tokens": 152,
+  "latency_s": 2.039,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

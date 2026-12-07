@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer names the Define Taxes as Python Code (account_python_tax) module, which matches the reference, and its supporting claim about Custom Formula taxes and the Formula field is backed by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1134,
+  "output_tokens": 94
+}

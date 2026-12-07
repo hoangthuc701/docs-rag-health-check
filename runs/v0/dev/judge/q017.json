@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer lists all three options (Always upon invoice, On early payment, Never) matching the reference and the cited excerpt, with accurate descriptions.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1506,
+  "output_tokens": 181
+}

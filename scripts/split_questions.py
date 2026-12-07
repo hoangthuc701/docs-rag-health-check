@@ -24,6 +24,10 @@ FIX_ANSWER = {
     # 'Fiscal Localization' is not stated in either gold chunk
     "q040": "Only if no journal entry has been posted yet; then another package can be selected.",
 }
+ADD_ALSO_OK = {
+    # found by reading the v1 dev answers: this chunk also says where the gain/loss accounts are set
+    "q045": ["accounting/bank/foreign_currency#configure-currencies"],
+}
 TARGET = {"single": (30, 18), "multi": (10, 6), "unanswerable": (10, 6)}  # (dev, test)
 
 
@@ -34,6 +38,8 @@ def main() -> None:
     for q in qs:
         if q["id"] in FIX_ANSWER:
             q["answer"] = FIX_ANSWER[q["id"]]
+        if q["id"] in ADD_ALSO_OK:
+            q["also_ok"] = q.get("also_ok", []) + ADD_ALSO_OK[q["id"]]
     dev, test = [], []
     for kind, (n_dev, n_test) in TARGET.items():
         group = [q for q in qs if q["kind"] == kind]

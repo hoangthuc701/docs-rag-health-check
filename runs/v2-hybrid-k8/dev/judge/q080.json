@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer says no, with one account internal transfers are impossible, and that at least two bank or cash accounts are needed, matching the reference and cited excerpt [1] exactly.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 584,
+  "output_tokens": 81
+}

@@ -1,0 +1,23 @@
+{
+  "text": "Plaid is the third-party provider listed as supported in the United States of America [1]. When connecting a bank, you can change the default third-party provider to Plaid if necessary [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/bank_synchronization#third-party-providers"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/bank_synchronization#third-party-providers",
+    "accounting/bank/bank_synchronization#update-synchronization-credentials",
+    "accounting/bank/bank_synchronization#first-synchronization",
+    "accounting/bank/bank_synchronization/basiq#connection-with-odoo",
+    "accounting/bank/transactions#duplicate-transactions",
+    "accounting/bank/bank_synchronization#why-do-my-transactions-only-synchronize-when-i-refresh-manually",
+    "accounting/bank#connect-a-bank-for-automatic-synchronization",
+    "accounting/bank/bank_synchronization/ponto#connection-with-odoo"
+  ],
+  "input_tokens": 3335,
+  "output_tokens": 58,
+  "latency_s": 1.667,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

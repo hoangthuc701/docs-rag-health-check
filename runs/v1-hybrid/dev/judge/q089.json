@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer identifies the Full Months option, explains the first month is recognized in full even with a 15th start date, and matches the excerpt's description of the Months option prorating ($50), all supported by cited excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1306,
+  "output_tokens": 95
+}

@@ -27,24 +27,26 @@ def load_split(split: str) -> list[dict]:
         return [json.loads(line) for line in f if line.strip()]
 
 
-def run(split: str, run_name: str | None, k: int = 5, limit: int | None = None,
+def run(split: str, run_name: str | None, k: int | None = None, limit: int | None = None,
         mode: str | None = None) -> dict:
-    """run_name None = retrieval only (free, no API key needed)."""
+    """run_name None = retrieval only (free, no API key needed). k None = the run's k, else 5."""
     qs = load_split(split)[:limit]
     settings = Settings.from_env() if run_name else None
     out_dir = RUNS / run_name / split if run_name else None
     if out_dir:
         (out_dir / "answers").mkdir(parents=True, exist_ok=True)
-        # a run keeps the retrieval mode it started with, so cached answers stay consistent
+        # a run keeps the retrieval mode and k it started with, so cached answers stay consistent
         meta_path = out_dir / "run.json"
         if meta_path.exists():
-            saved = json.loads(meta_path.read_text(encoding="utf-8"))["retrieval"]
-            if mode and mode != saved:
-                raise SystemExit(f"run {run_name} used retrieval={saved}; start a new run name for {mode}")
-            mode = saved
+            saved = json.loads(meta_path.read_text(encoding="utf-8"))
+            for name, given in (("retrieval", mode), ("k", k)):
+                if given is not None and given != saved[name]:
+                    raise SystemExit(f"run {run_name} used {name}={saved[name]}; start a new run name for {given}")
+            mode, k = saved["retrieval"], saved["k"]
         else:
-            mode = mode or Retriever.default_mode()
+            mode, k = mode or Retriever.default_mode(), k or 5
             meta_path.write_text(json.dumps({"retrieval": mode, "k": k}) + "\n", encoding="utf-8")
+    k = k or 5
     retriever = Retriever(mode=mode)
 
     outcomes: list[Outcome] = []
@@ -68,11 +70,12 @@ def run(split: str, run_name: str | None, k: int = 5, limit: int | None = None,
         o = score(q, retrieved, ans, k)
         verdict = out_dir / "judge" / f"{q['id']}.json" if out_dir else None
         if verdict and verdict.exists():
-            o.correct = json.loads(verdict.read_text(encoding="utf-8"))["verdict"]
+            v = json.loads(verdict.read_text(encoding="utf-8"))
+            o.correct, o.unsupported = v["verdict"], v.get("unsupported")
         outcomes.append(o)
 
     table = {"retrieval": retriever.mode}
-    table.update(summarize(outcomes) if outcomes else {"questions": "0 (no question file yet)"})
+    table.update(summarize(outcomes, k) if outcomes else {"questions": "0 (no question file yet)"})
     if answers:
         lat = [a["latency_s"] for a in answers.values()]
         tin = sum(a["input_tokens"] for a in answers.values())
@@ -87,6 +90,7 @@ def run(split: str, run_name: str | None, k: int = 5, limit: int | None = None,
         "split": split, "run": run_name, "k": k, "table": table,
         "per_question": [{"id": o.qid, "kind": o.kind, "recall": o.recall, "refused": o.refused,
                           "cited": o.cited, "cited_ok": o.cited_ok, "correct": o.correct,
+                          "unsupported": o.unsupported,
                           "failures": o.failures()} for o in outcomes],
     }
     if out_dir:

@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that tax carryover is activated by default in countries where it is required, naming Belgium, France, and Italy, which matches the reference and is directly supported by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 927,
+  "output_tokens": 84
+}

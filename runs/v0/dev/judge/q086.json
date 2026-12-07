@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the first model in the sequence is applied, matching the reference, and its extra claims (drag-and-drop reordering, manual models appearing as action buttons) are all supported by excerpt [4].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 911,
+  "output_tokens": 91
+}

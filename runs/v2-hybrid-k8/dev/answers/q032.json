@@ -1,0 +1,23 @@
+{
+  "text": "Yes. Select the bills, then enable the Group Payments option so that all payments from the same contact are combined into a single payment [2].\n\n1. Go to Accounting > Vendors > Bills/Refunds, group by Payment Method in the search bar, and select the bills [2].\n2. Click Pay, then select the Journal and the Payment Date [2].\n3. Enable Group Payments, then click Create payment [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/pay_checks",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments",
+    "accounting/vendor_bills#bill-completion",
+    "accounting/vendor_bills#payment-and-reconciliation",
+    "accounting/payments/sepa_payments#registering-payments",
+    "accounting/payments",
+    "accounting/get_started#payment-terms",
+    "accounting/vendor_bills/assets#creation-from-a-vendor-bill"
+  ],
+  "input_tokens": 3206,
+  "output_tokens": 325,
+  "latency_s": 2.708,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,23 @@
+{
+  "text": "You configure the tax reduction on the payment term, with the Early Discount checkbox enabled, and choose one of three options [1]. With **Always (upon invoice)**, the tax is always reduced, and the base is the discounted amount whether or not the customer benefits from the discount [1]. With **On early payment**, the tax is reduced only if the customer pays early [1]. With **Never**, the tax is never reduced, and the base is the full amount [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/cash_discounts#tax-reductions"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/cash_discounts#tax-reductions",
+    "accounting/customer_invoices/cash_discounts#configuration",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice",
+    "accounting/customer_invoices/cash_discounts#payment-reconciliation",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/cash_discounts",
+    "accounting/taxes/avalara/avatax_use#fixed-price-discounts",
+    "accounting/customer_invoices/cash_discounts#payment-terms"
+  ],
+  "input_tokens": 3202,
+  "output_tokens": 389,
+  "latency_s": 3.315,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

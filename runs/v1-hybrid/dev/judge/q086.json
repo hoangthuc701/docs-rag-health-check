@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the first model in the sequence is applied, matching the reference, and the cited excerpt supports this and the drag-and-drop reordering.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 878,
+  "output_tokens": 72
+}

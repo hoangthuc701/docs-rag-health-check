@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that the first fiscal position in sequence whose conditions are all met is applied, matching the reference, and its example is directly supported by excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1030,
+  "output_tokens": 77
+}

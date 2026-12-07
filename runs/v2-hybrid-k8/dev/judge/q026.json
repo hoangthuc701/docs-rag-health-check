@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that accounts are grouped automatically by code so 131200 falls into group 131000, matching the reference, and the excerpt supports both that and the optional Group field under View.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 684,
+  "output_tokens": 82
+}

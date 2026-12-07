@@ -1,0 +1,9 @@
+{
+  "verdict": "wrong",
+  "unsupported": false,
+  "reason": "The reference says the Gain and Loss accounts for exchange differences are set in Accounting > Configuration > Settings under Default Accounts, but the answer directs the user to the Currencies page instead and claims the Settings page does not control exchange rate accounts, contradicting the reference.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 956,
+  "output_tokens": 117
+}

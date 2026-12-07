@@ -1,0 +1,24 @@
+{
+  "text": "You can set the exchange gain and loss accounts under Accounting > Configuration > Settings, in the Default Accounts section, by editing the Journal, Gain, and Loss accounts [2]. You can also define the accounts and journals for currency gains or losses from Accounting > Configuration > Currencies [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/multi_currency#exchange-difference-entries",
+    "accounting/bank/foreign_currency#configure-currencies"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting/get_started/multi_currency#exchange-difference-entries",
+    "accounting/customer_invoices/cash_discounts#cash-discount-gain-loss-accounts",
+    "accounting/bank/foreign_currency#unrealized-currencies-report",
+    "accounting/get_started/multi_currency#exchange-rate-journal-entries",
+    "accounting/bank/reconciliation#set-account",
+    "accounting/get_started/inventory_valuation#configuration",
+    "accounting/vendor_bills/assets#asset-modification-and-disposal"
+  ],
+  "input_tokens": 3428,
+  "output_tokens": 235,
+  "latency_s": 2.94,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

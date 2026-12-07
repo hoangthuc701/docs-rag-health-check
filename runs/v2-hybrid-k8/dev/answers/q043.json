@@ -1,0 +1,21 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/vendor_bills/assets#asset-account",
+    "accounting/vendor_bills/assets",
+    "accounting/vendor_bills/assets#assets-or-depreciation-models-import",
+    "accounting/vendor_bills/assets#asset-creation",
+    "accounting/customer_invoices/customer_addresses",
+    "accounting#international-standards",
+    "accounting/taxes/eu_distance_selling#one-stop-shop-oss",
+    "accounting/get_started/cheat_sheet~2"
+  ],
+  "input_tokens": 2752,
+  "output_tokens": 13,
+  "latency_s": 1.742,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

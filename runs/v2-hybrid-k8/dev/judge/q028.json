@@ -1,0 +1,9 @@
+{
+  "verdict": "partial",
+  "unsupported": false,
+  "reason": "The answer correctly gives the menu path and New step, but omits the reference's key fact that the report is edited through the Knowledge app, which is in the cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 893,
+  "output_tokens": 193
+}

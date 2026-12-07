@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states that validated batches cannot receive additional payments and that the batch can be deleted via Actions > Delete, matching the reference and the cited note in excerpt [1].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1376,
+  "output_tokens": 192
+}

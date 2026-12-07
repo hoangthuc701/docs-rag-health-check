@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer covers the Send Copy To field in Advanced Settings, XML format, and semicolon-separated addresses without spaces, all matching the reference and cited excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 930,
+  "output_tokens": 82
+}

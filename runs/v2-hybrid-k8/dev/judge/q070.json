@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer covers activating SCT under Vendor Payments in settings, adding it to the bank journal's Outgoing Payments, creating the payment, batching it, and clicking Initiate Payment to connect to Ponto and sign, all matching the reference and the cited excerpts.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1654,
+  "output_tokens": 116
+}

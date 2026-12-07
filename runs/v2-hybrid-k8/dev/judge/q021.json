@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer covers the restrictive audit trail (cannot delete, only cancel or archive) and the rule that an account with transactions can't be deleted, so it should be marked Deprecated, with all claims backed by cited excerpts [1] and [8].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1290,
+  "output_tokens": 114
+}

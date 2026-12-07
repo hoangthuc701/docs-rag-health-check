@@ -1,0 +1,23 @@
+{
+  "text": "The documentation says the server checks once a day whether an entry must be posted, so it can take up to 24 hours before you see a change from Draft to Posted [1]. Odoo Accounting handles deferred expenses by spreading them across multiple entries that are posted periodically [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills/deferred_expenses"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/vendor_bills/deferred_expenses#generate-deferral-entries-on-validation",
+    "accounting/reporting/tax_returns#submit",
+    "accounting/reporting/tax_returns#review",
+    "accounting/get_started/chart_of_accounts#assets",
+    "accounting/get_started/inventory_valuation#stock-closing-entry",
+    "accounting/vendor_bills/deferred_expenses#generate-grouped-deferral-entries-manually",
+    "accounting/get_started/inventory_valuation#accrual-entries"
+  ],
+  "input_tokens": 4912,
+  "output_tokens": 296,
+  "latency_s": 2.888,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

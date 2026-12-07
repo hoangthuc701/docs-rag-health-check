@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer states the key facts from the reference (manual override of the Intra-Community Valid field, logged in the chatter), and the extra format-check claim is supported by excerpt [2].",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1295,
+  "output_tokens": 84
+}

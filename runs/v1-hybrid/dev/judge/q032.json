@@ -1,0 +1,9 @@
+{
+  "verdict": "correct",
+  "unsupported": false,
+  "reason": "The answer says yes and tells the user to enable the Group Payments option when paying multiple bills, which matches the reference and is supported by excerpt [2]; the extra steps about grouping by Payment Method and leaving the option unchecked are also in the excerpt.",
+  "judge_model": "occ/claude-haiku-5-5",
+  "judge_version": "j1",
+  "input_tokens": 1066,
+  "output_tokens": 220
+}

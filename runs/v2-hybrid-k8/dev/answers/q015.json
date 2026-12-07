@@ -1,0 +1,23 @@
+{
+  "text": "The Import OSS scheme covers goods valued at or below €150 [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/eu_distance_selling#one-stop-shop-oss"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/eu_distance_selling#one-stop-shop-oss",
+    "accounting/taxes/eu_distance_selling#reports",
+    "accounting/bank/transactions#import-transactions",
+    "accounting/vendor_bills/assets#assets-or-depreciation-models-import",
+    "accounting/get_started#prepare-the-opening-trial-balance",
+    "accounting/get_started#prepare-the-inventory",
+    "accounting/vendor_bills/assets#settings",
+    "accounting/get_started/consolidation#import-a-mapping"
+  ],
+  "input_tokens": 4678,
+  "output_tokens": 86,
+  "latency_s": 1.384,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}
