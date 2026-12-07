@@ -1,0 +1,20 @@
+{
+  "text": "To use Custom Formula taxes (Python-formula taxes), you need to install the Define Taxes as Python Code (account_python_tax) module [1]. Note that if a tax can be expressed as a multiple of the product quantity, a Fixed tax is strongly recommended instead [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/tax_computation#custom-formula"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/tax_computation#custom-formula",
+    "accounting/reporting/customize#custom-python-function-engine",
+    "accounting/reporting/customize#prefix-of-account-codes-engine~2",
+    "accounting/reporting/customize#report-configuration~2",
+    "accounting/reporting/customize#prefix-of-account-codes-engine"
+  ],
+  "input_tokens": 3141,
+  "output_tokens": 95,
+  "latency_s": 2.175,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

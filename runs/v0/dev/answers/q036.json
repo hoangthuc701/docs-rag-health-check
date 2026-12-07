@@ -1,0 +1,20 @@
+{
+  "text": "The excerpts don't describe the exact default invoice number format. They do indicate that the default sequence periodicity is every year, and that adding the month to the format would change it to every month [1]. Because a sequence periodicity defines the period over which numbering runs, this suggests the default numbering restarts each year, but the excerpts don't state that directly [1]. I could not find a complete description of the default format or an explicit reset rule.",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/sequence#changing-the-default-sequence"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/sequence#changing-the-default-sequence",
+    "accounting/customer_invoices#invoice-confirmation",
+    "accounting/vendor_bills/sequence#changing-the-default-sequence",
+    "accounting/reporting/year_end#appropriation-current-year-earnings-accounts",
+    "accounting/vendor_bills#bill-confirmation"
+  ],
+  "input_tokens": 1620,
+  "output_tokens": 461,
+  "latency_s": 3.54,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

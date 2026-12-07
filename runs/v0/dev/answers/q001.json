@@ -1,0 +1,20 @@
+{
+  "text": "Yes, you can manually override the Intra-Community Valid checkbox on a contact if the automatic VIES check is incorrect, such as when a company was recently created and its VAT is not yet in the VIES [1]. This change is logged in the chatter for transparency [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/vat_verification#vies-vat-number-verification"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/vat_verification#vies-vat-number-verification",
+    "accounting/taxes/vat_verification",
+    "accounting/bank/bank_synchronization#synchronization-errors-or-disconnections",
+    "accounting/customer_invoices/electronic_invoicing#contact-verification",
+    "accounting/taxes/avalara#create-an-avalara-included-account"
+  ],
+  "input_tokens": 2079,
+  "output_tokens": 88,
+  "latency_s": 2.298,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

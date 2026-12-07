@@ -1,0 +1,20 @@
+{
+  "text": "Once you post an entry in a restricted journal, you cannot disable the feature anymore [1]. Once posted, you also cannot edit any secured entry [1]. The excerpts do not say whether the setting can be turned off before any entry is posted.",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/data_inalterability#secure-posted-entries-with-hash",
+    "accounting/reporting/data_inalterability#inalterability-features",
+    "accounting/reporting/data_inalterability#report-download",
+    "accounting/reporting/data_inalterability",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes"
+  ],
+  "input_tokens": 2812,
+  "output_tokens": 259,
+  "latency_s": 2.218,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

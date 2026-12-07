@@ -1,0 +1,21 @@
+{
+  "text": "Yes, mandates are automatically closed 36 months after the date of the last collection. [1] If a validity date was set when creating the mandate, the mandate also remains active only until that date, after which it is closed automatically. [4]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/sepa_payments#closing-or-revoking-a-mandate",
+    "accounting/payments/sepa_payments#creating-mandates"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/sepa_payments#closing-or-revoking-a-mandate",
+    "accounting/payments/sepa_payments#mandates",
+    "accounting/payments/sepa_payments",
+    "accounting/payments/sepa_payments#creating-mandates",
+    "accounting/payments/batch#configuration"
+  ],
+  "input_tokens": 2231,
+  "output_tokens": 72,
+  "latency_s": 1.922,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

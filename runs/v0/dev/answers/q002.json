@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/payments#online-payments",
+    "accounting/payments/sepa_payments#sdd-rejections",
+    "accounting/taxes/avalara/avatax_use#automatic-triggers",
+    "accounting/get_started#fiscal-positions",
+    "accounting/get_started/avg_price_valuation#anglo-saxon-accounting"
+  ],
+  "input_tokens": 2922,
+  "output_tokens": 189,
+  "latency_s": 2.614,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

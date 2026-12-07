@@ -1,0 +1,20 @@
+{
+  "text": "The first fiscal position in the sequence that meets all its conditions is applied when several match simultaneously [1]. For example, if the first fiscal position targets country A and the second targets a country group containing country A, only the first is applied to customers from country A [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/fiscal_positions#automatic-application"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/fiscal_positions#automatic-application",
+    "accounting/taxes/avalara#fiscal-positions",
+    "accounting/taxes#tax-mapping",
+    "accounting/get_started/tax_units#fiscal-position",
+    "accounting/taxes/fiscal_positions"
+  ],
+  "input_tokens": 2364,
+  "output_tokens": 80,
+  "latency_s": 1.623,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/payments#reconciling-payments-with-bank-transactions",
+    "accounting/bank/reconciliation#existing-items",
+    "accounting/reporting/analytic_accounting#analytic-distribution-models~2",
+    "accounting/get_started#open-invoices-and-bills",
+    "accounting/vendor_bills/assets#creation-from-a-vendor-bill"
+  ],
+  "input_tokens": 2291,
+  "output_tokens": 242,
+  "latency_s": 2.593,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

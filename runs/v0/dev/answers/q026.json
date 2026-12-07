@@ -1,0 +1,20 @@
+{
+  "text": "By default, groups are handled automatically based on the account code, so a new account 131200 falls into group 131000 [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/chart_of_accounts#account-groups"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started/chart_of_accounts#account-groups",
+    "accounting/get_started/chart_of_accounts#create-account-groups-manually",
+    "accounting/reporting/customize#create-a-new-field-on-journal-item",
+    "accounting/reporting/analytic_accounting#analytic-plans",
+    "accounting/get_started/consolidation#consolidation-tools~2"
+  ],
+  "input_tokens": 2655,
+  "output_tokens": 38,
+  "latency_s": 1.86,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

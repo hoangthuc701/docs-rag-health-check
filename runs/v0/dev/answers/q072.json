@@ -1,0 +1,20 @@
+{
+  "text": "No, once a batch is validated, no additional payments can be added to it [1]. If necessary, you can delete the batch by clicking (Actions) and then (Delete) [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/batch#batch-creation"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/batch#batch-creation",
+    "accounting/payments/batch#bank-reconciliation",
+    "accounting/bank/bank_synchronization/ponto#vendor-payments-with-ponto",
+    "accounting/payments#registering-a-single-payment-for-multiple-customers-or-vendors-batch-payments",
+    "accounting/payments/sepa_payments#processing-sdd-payments"
+  ],
+  "input_tokens": 2428,
+  "output_tokens": 57,
+  "latency_s": 1.443,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/taxes/avalara#avalara-direct",
+    "accounting/taxes/avalara#avalara-included",
+    "accounting/reporting/year_end#lock-everything-date",
+    "accounting/taxes/avalara#migrate-to-avalara-included",
+    "accounting/taxes/avalara#configuration"
+  ],
+  "input_tokens": 2049,
+  "output_tokens": 13,
+  "latency_s": 1.265,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

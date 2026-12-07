@@ -1,0 +1,20 @@
+{
+  "text": "No, you cannot view it again. The API key can be copied only at its creation and cannot be retrieved later [1]. If you need it again, create a new API key and delete the old one [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/silverfin#odoo-api-key"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/silverfin#odoo-api-key",
+    "accounting/reporting/silverfin#for-all-databases-fiduciaries",
+    "accounting/reporting/silverfin#per-database",
+    "accounting/reporting/silverfin#configuration",
+    "accounting/taxes/avalara#test-connection-2"
+  ],
+  "input_tokens": 1158,
+  "output_tokens": 58,
+  "latency_s": 1.355,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

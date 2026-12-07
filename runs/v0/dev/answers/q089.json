@@ -1,0 +1,20 @@
+{
+  "text": "Set the **Based on** option to **Full Months** in Accounting > Configuration > Settings. [1] With this option, any month started is treated as a complete month, so even if the Start Date is the 15th, a full $100 is recognized in the first partial month. [1]",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/deferred_revenues#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/deferred_revenues#configuration",
+    "accounting/vendor_bills/deferred_expenses#configuration",
+    "accounting/customer_invoices/deferred_revenues#generate-deferral-entries-on-validation",
+    "accounting/customer_invoices/deferred_revenues#generate-grouped-deferral-entries-manually",
+    "accounting/vendor_bills/deferred_expenses#generate-grouped-deferral-entries-manually"
+  ],
+  "input_tokens": 4383,
+  "output_tokens": 242,
+  "latency_s": 2.751,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

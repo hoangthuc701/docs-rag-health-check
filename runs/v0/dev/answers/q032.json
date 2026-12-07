@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/vendor_bills#bill-completion",
+    "accounting/payments/pay_checks",
+    "accounting/customer_invoices/payment_terms#end-of-the-month-buffer",
+    "accounting/vendor_bills/assets#creation-from-a-vendor-bill",
+    "accounting/payments/sepa_payments#registering-payments"
+  ],
+  "input_tokens": 2367,
+  "output_tokens": 151,
+  "latency_s": 2.164,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

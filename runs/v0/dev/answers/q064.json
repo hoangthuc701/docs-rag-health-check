@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/get_started#payment-terms",
+    "accounting/get_started#prepare-invoices-and-bills",
+    "accounting/bank/loans#loan-entries-mechanism",
+    "accounting/payments/pay_checks#configuration",
+    "accounting/payments#registering-payments-on-multiple-invoices-credit-notes-or-bills-refunds-group-payments"
+  ],
+  "input_tokens": 2948,
+  "output_tokens": 13,
+  "latency_s": 1.52,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

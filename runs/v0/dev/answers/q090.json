@@ -1,0 +1,22 @@
+{
+  "text": "Your 8.26€ excluding tax with 21% VAT gives 8.26€ × 1.21 = 9.99€, so the tax-included total is 9.99€ [1]. Pricing with tax excluded and pricing with tax included are not symmetrical, so 10€ tax included corresponds to 8.26€ plus 1.74€ tax, not to 8.26€ with 21% added [1]. To get a 10€ total for customers, you need a separate B2C pricelist and B2C fiscal position on the quotation [2][3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/B2B_B2C",
+    "accounting/taxes/B2B_B2C#test-by-creating-a-quotation",
+    "accounting/taxes/B2B_B2C#setting-your-products"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/B2B_B2C",
+    "accounting/taxes/B2B_B2C#test-by-creating-a-quotation",
+    "accounting/taxes/B2B_B2C#setting-your-products",
+    "accounting/get_started/avg_price_valuation#compute-average-cost",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2"
+  ],
+  "input_tokens": 3762,
+  "output_tokens": 548,
+  "latency_s": 3.851,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

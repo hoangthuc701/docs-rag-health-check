@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/payments#auto-reconcile-feature",
+    "accounting/payments/batch",
+    "accounting/payments#for-multiple-invoices-or-bills",
+    "accounting/bank/reconciliation#reconciliation-models",
+    "accounting/bank/reconciliation#netting-with-bank-transactions"
+  ],
+  "input_tokens": 2285,
+  "output_tokens": 184,
+  "latency_s": 2.993,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

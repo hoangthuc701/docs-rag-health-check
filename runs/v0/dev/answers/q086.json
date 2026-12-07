@@ -1,0 +1,20 @@
+{
+  "text": "If two automated reconciliation models match the same record, the first one in the sequence is applied [4]. You can change the order by dragging and dropping the handle icon next to each model's name [4]. Manual models do not compete this way, because they appear as possible action buttons when you reconcile [4].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/reconciliation_models#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/reconciliation_models#internal-transfers",
+    "accounting/bank/internal_transfers#register-an-internal-transfer-from-one-bank-to-another",
+    "accounting/bank/reconciliation#possible-actions",
+    "accounting/bank/reconciliation_models#configuration",
+    "accounting/bank/reconciliation_models#matching-conditions"
+  ],
+  "input_tokens": 2987,
+  "output_tokens": 168,
+  "latency_s": 1.917,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

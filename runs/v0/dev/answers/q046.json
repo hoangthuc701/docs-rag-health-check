@@ -1,0 +1,20 @@
+{
+  "text": "The CABA short code is the default short code for the Cash Basis Taxes journal, whose entries are named with it by default [2]. This journal is the Tax Cash Basis Journal you define after enabling Cash Basis in Accounting > Configuration > Settings [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes/cash_basis#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started/chart_of_accounts#allow-reconciliation",
+    "accounting/taxes/cash_basis#configuration",
+    "accounting/payments#registering-a-partial-payment",
+    "accounting/taxes#overview",
+    "accounting/taxes"
+  ],
+  "input_tokens": 1559,
+  "output_tokens": 88,
+  "latency_s": 1.622,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

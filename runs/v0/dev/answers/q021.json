@@ -1,0 +1,20 @@
+{
+  "text": "The restrictive audit trail prevents tracked records from being deleted, so they can only be cancelled or archived instead [1]. To enable it, go to Accounting > Settings > Configuration, scroll to the Reporting section, and tick Restrictive Audit Trail [1].\n\nI could not find this in the documentation for retiring a GL account that already has transactions.",
+  "refused": true,
+  "cited_ids": [
+    "accounting/reporting#audit-trail"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting#audit-trail",
+    "accounting/customer_invoices/electronic_invoicing/denmark#immutable-transaction-records",
+    "accounting/bank/bank_synchronization#why-is-there-an-error-when-deleting-a-synchronization-in-odoo",
+    "accounting/bank#create-a-bank-account",
+    "accounting/reporting"
+  ],
+  "input_tokens": 1836,
+  "output_tokens": 401,
+  "latency_s": 2.662,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

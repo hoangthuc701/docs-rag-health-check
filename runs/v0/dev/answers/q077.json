@@ -1,0 +1,20 @@
+{
+  "text": "According to the documentation, a loan can be cancelled, and in that case all entries will be deleted even if they were already posted [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/loans#closing-a-loan"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/loans#closing-a-loan",
+    "accounting/get_started/chart_of_accounts#assets",
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/bank/loans#loan-entries-mechanism",
+    "accounting/bank/bank_synchronization#why-are-no-transactions-visible"
+  ],
+  "input_tokens": 1872,
+  "output_tokens": 41,
+  "latency_s": 1.744,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

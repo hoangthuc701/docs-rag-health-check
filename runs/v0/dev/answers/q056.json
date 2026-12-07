@@ -1,0 +1,21 @@
+{
+  "text": "The server checks once a day whether an entry must be posted, so it can take up to 24 hours before a deferred expense entry changes from Draft to Posted [1]. Entries that are set to \"Create in draft\" on an account are also created as drafts and are not validated until you complete them [3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/get_started/chart_of_accounts#assets"
+  ],
+  "retrieved_ids": [
+    "accounting/vendor_bills/deferred_expenses",
+    "accounting/customer_invoices/deferred_revenues",
+    "accounting/get_started/chart_of_accounts#assets",
+    "accounting/vendor_bills/assets#manual-creation",
+    "accounting/bank/loans#closing-a-loan"
+  ],
+  "input_tokens": 1972,
+  "output_tokens": 213,
+  "latency_s": 2.373,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

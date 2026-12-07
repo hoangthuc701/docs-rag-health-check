@@ -1,0 +1,569 @@
+{
+  "split": "dev",
+  "run": "v0",
+  "k": 5,
+  "table": {
+    "questions": "50 (40 answerable, 10 unanswerable)",
+    "recall@5": "73.8%",
+    "recall@5 single": "73.3%",
+    "recall@5 multi": "75.0%",
+    "refused when docs have no answer": "90.0%",
+    "refused although docs answer it": "20.0%",
+    "answers citing >=1 gold section": "93.8%",
+    "citations that point to gold": "76.1%",
+    "model": "occ/claude-haiku-5-5",
+    "latency p50": "2.17 s",
+    "tokens per question (in/out)": "2316 / 190",
+    "$ per 1k questions": "$0.33"
+  },
+  "per_question": [
+    {
+      "id": "q001",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q002",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q005",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q010",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q011",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "retrieval_miss"
+      ]
+    },
+    {
+      "id": "q013",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q015",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q017",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q021",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": true,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q023",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q025",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q026",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q027",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 2,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q028",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q029",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 3,
+      "cited_ok": 2,
+      "correct": null,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q030",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q031",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": true,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q032",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q034",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q035",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q036",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q038",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q041",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q043",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q045",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q046",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q052",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q056",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q059",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 2,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q060",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q061",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q063",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": false,
+      "cited": 3,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q064",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q066",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q069",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q070",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 2,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q071",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q072",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q074",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q075",
+      "kind": "multi",
+      "recall": 0.5,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q077",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q078",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "citation_off_gold"
+      ]
+    },
+    {
+      "id": "q080",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q081",
+      "kind": "unanswerable",
+      "recall": null,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "no_refusal"
+      ]
+    },
+    {
+      "id": "q082",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q084",
+      "kind": "multi",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 2,
+      "cited_ok": 2,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q086",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q088",
+      "kind": "single",
+      "recall": 0.0,
+      "refused": true,
+      "cited": 0,
+      "cited_ok": 0,
+      "correct": null,
+      "failures": [
+        "retrieval_miss",
+        "wrong_refusal"
+      ]
+    },
+    {
+      "id": "q089",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 1,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": []
+    },
+    {
+      "id": "q090",
+      "kind": "single",
+      "recall": 1.0,
+      "refused": false,
+      "cited": 3,
+      "cited_ok": 1,
+      "correct": null,
+      "failures": [
+        "citation_off_gold"
+      ]
+    }
+  ]
+}

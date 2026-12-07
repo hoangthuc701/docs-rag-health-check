@@ -1,0 +1,21 @@
+{
+  "text": "The documentation says that when synchronizing bank accounts, you should delete any transactions from before the trial balance date so the account balance is correct [1]. A Lock Everything date, set under Accounting > Accounting > Lock Dates, prevents changes to posted entries dated on or before that date and blocks new entries with those dates [2]. The excerpts do not say whether a lock date stops bank sync from importing older transactions, so I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [
+    "accounting/get_started#opening-bank-and-credit-card-transactions",
+    "accounting/reporting/year_end#lock-everything-date"
+  ],
+  "retrieved_ids": [
+    "accounting/get_started#opening-bank-and-credit-card-transactions",
+    "accounting/reporting/year_end#lock-everything-date",
+    "accounting/reporting/year_end#closing-a-fiscal-year",
+    "accounting/reporting/tax_returns#tax-return-lock-date",
+    "accounting/reporting/year_end#lock-date-exception"
+  ],
+  "input_tokens": 2190,
+  "output_tokens": 647,
+  "latency_s": 5.004,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

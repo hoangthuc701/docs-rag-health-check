@@ -1,0 +1,12 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# built artifacts (rebuild with `python -m docs_rag index`)
+var/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

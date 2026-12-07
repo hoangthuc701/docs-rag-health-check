@@ -1,0 +1,21 @@
+{
+  "text": "To make VAT apply to price plus ecotax, create the ecotax with the Affect Base of Subsequent Taxes setting enabled in the Advanced Options tab, then drag it before the 21% VAT in the Taxes list [3]. The 21% VAT should have Base affected by preceding taxes enabled so it uses the adjusted base [1].\n\nThe order is set by the Taxes list, not by the order you add taxes to the invoice line, so it doesn't matter which you add first on the line [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/taxes#extra-taxes",
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2"
+  ],
+  "retrieved_ids": [
+    "accounting/taxes/tax_computation#affect-base-of-subsequent-taxes~2",
+    "accounting/taxes/B2B_B2C#setting-the-b2c-fiscal-position",
+    "accounting/taxes#extra-taxes",
+    "accounting/customer_invoices/electronic_invoicing/belgium#compliance-with-belgian-e-invoicing-regulations",
+    "accounting/taxes#configure-how-tax-journal-items-are-created"
+  ],
+  "input_tokens": 3071,
+  "output_tokens": 653,
+  "latency_s": 4.382,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

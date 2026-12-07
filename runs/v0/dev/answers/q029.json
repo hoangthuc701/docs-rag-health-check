@@ -1,0 +1,22 @@
+{
+  "text": "A record can only have payment terms or a fixed due date, not both, because they are both used to dictate when payment is due [4]. Installment payments are defined through payment terms with multiple terms [2]. Customers see the installment dates if the Show installment dates checkbox is ticked on the payment terms, which displays a breakdown of each payment and its due date on the invoice report [2][3].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started#payment-terms",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/payment_terms",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice",
+    "accounting/get_started#payment-terms",
+    "accounting/bank/loans#loan-entries-mechanism"
+  ],
+  "input_tokens": 2610,
+  "output_tokens": 214,
+  "latency_s": 3.138,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,21 @@
+{
+  "text": "To have assets created and running automatically, set the equipment account's Automation option to \"Create and validate\" and select a Deferred Expense Model. Open the account from the chart of accounts, click View on the account line, and go to the Automation tab [3]. With this option, whenever a transaction is posted on the account, an entry is created and immediately validated [3]. Assets created from vendor bills or journal items are posted and running immediately [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/get_started/chart_of_accounts#assets",
+    "accounting/vendor_bills/assets#asset-creation"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/analytic_accounting#analytic-distribution-models~2",
+    "accounting/vendor_bills/assets#asset-creation",
+    "accounting/get_started/chart_of_accounts#assets",
+    "accounting/vendor_bills/assets",
+    "accounting/vendor_bills/assets#creation-from-a-vendor-bill"
+  ],
+  "input_tokens": 1934,
+  "output_tokens": 434,
+  "latency_s": 3.494,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

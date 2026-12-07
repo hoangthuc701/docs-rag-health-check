@@ -1,0 +1,21 @@
+{
+  "text": "You set the accounts for exchange gains and losses under Accounting > Configuration > Currencies, where you can also define the accounts and journals used to record gains or losses from exchange rate differences [1]. The Settings page under Default Accounts controls only the cash discount gain and loss accounts, not the exchange rate ones [4].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting/customer_invoices/cash_discounts#cash-discount-gain-loss-accounts"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting/bank/foreign_currency#unrealized-currencies-report",
+    "accounting#multi-currency-environment",
+    "accounting/customer_invoices/cash_discounts#cash-discount-gain-loss-accounts",
+    "accounting/payments#registering-payments-from-an-invoice-or-bill"
+  ],
+  "input_tokens": 2408,
+  "output_tokens": 233,
+  "latency_s": 2.237,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

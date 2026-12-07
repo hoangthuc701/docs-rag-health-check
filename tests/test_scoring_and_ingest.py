@@ -1,0 +1,50 @@
+from docs_rag.answer import REFUSAL, parse
+from docs_rag.ingest import Chunk, clean_block, find_headings
+from docs_rag.retrieve import Hit
+from docs_rag.scoring import retrieval_recall, score, summarize
+
+
+def q(kind="single", gold=("a",), also=()):
+    return {"id": "q1", "kind": kind, "gold_ids": list(gold), "also_ok": list(also)}
+
+
+def test_recall_single_and_also_ok():
+    assert retrieval_recall(q(), ["x", "a"]) == 1
+    assert retrieval_recall(q(), ["x", "y"]) == 0
+    assert retrieval_recall(q(also=["b"]), ["b"]) == 1
+
+
+def test_recall_multi_counts_each_gold():
+    assert retrieval_recall(q("multi", ("a", "b")), ["a", "z"]) == 0.5
+    assert retrieval_recall(q("multi", ("a", "b")), ["b", "a"]) == 1
+    assert retrieval_recall(q("unanswerable", ()), ["a"]) is None
+
+
+def test_recall_only_top_k():
+    assert retrieval_recall(q(), ["1", "2", "3", "4", "5", "a"], k=5) == 0
+
+
+def test_failures_and_summary():
+    ok = score(q(), ["a"], {"refused": False, "cited_ids": ["a"]})
+    off = score(q(), ["a"], {"refused": False, "cited_ids": ["x"]})
+    leak = score(q("unanswerable", ()), ["a"], {"refused": False, "cited_ids": ["a"]})
+    assert ok.failures() == []
+    assert off.failures() == ["citation_off_gold"]
+    assert leak.failures() == ["no_refusal"]
+    t = summarize([ok, off, leak])
+    assert t["refused when docs have no answer"] == "0.0%"
+    assert t["citations that point to gold"] == "50.0%"
+
+
+def test_parse_citations_and_refusal():
+    hits = [Hit(Chunk(c, "d", [], "", 1, 1), 1.0, i + 1) for i, c in enumerate(["a", "b"])]
+    assert parse("Do X [2]. Then Y [1][2]. Z [7].", hits) == (False, ["b", "a"], [7])
+    assert parse(REFUSAL, hits)[0] is True
+
+
+def test_headings_and_markup():
+    lines = ["=====", "Title", "=====", "", "Intro", "", "Sub", "---", "", "body"]
+    assert [(t, s) for _, s, t in find_headings(lines)] == [("Title", "o="), ("Sub", "u-")]
+    text = clean_block([".. note::", "   Go to :menuselection:`Accounting -->", "   Settings` and click",
+                        "   :guilabel:`Save`.", ".. image:: x.png", "   :alt: x", "", "After."])
+    assert text == "Note:\nGo to Accounting >\nSettings and click\nSave.\n\nAfter."

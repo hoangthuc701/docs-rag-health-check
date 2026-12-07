@@ -1,0 +1,20 @@
+{
+  "text": "To reset a posted tax return entry to draft, click the vertical ellipsis icon on the tax return and select View Entry, then choose Reset to Draft [1]. First, the Lock Tax Return date must be removed manually using a lock date exception, because the entry cannot be reset while the date is locked [1]. The excerpts do not describe how to create a lock date exception, so I could not find those steps.",
+  "refused": false,
+  "cited_ids": [
+    "accounting/reporting/tax_returns#submit"
+  ],
+  "retrieved_ids": [
+    "accounting/reporting/tax_returns#submit",
+    "accounting/reporting/tax_returns#review",
+    "accounting/reporting/tax_returns#pay",
+    "accounting/reporting/year_end#submit",
+    "accounting/taxes#filing-tax-returns"
+  ],
+  "input_tokens": 2559,
+  "output_tokens": 284,
+  "latency_s": 2.314,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

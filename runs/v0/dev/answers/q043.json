@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/customer_invoices/customer_addresses",
+    "accounting/vendor_bills/assets#asset-account",
+    "accounting/vendor_bills/assets#assets-or-depreciation-models-import",
+    "accounting/taxes/fiscal_positions#account-mapping",
+    "accounting/vendor_bills/assets"
+  ],
+  "input_tokens": 1954,
+  "output_tokens": 13,
+  "latency_s": 1.186,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

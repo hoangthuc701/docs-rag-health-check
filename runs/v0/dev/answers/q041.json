@@ -1,0 +1,18 @@
+{
+  "text": "I could not find this in the documentation.",
+  "refused": true,
+  "cited_ids": [],
+  "retrieved_ids": [
+    "accounting/reporting/year_end#appropriation-current-year-earnings-accounts",
+    "accounting/reporting/year_end#balancing-the-trial-balance",
+    "accounting/reporting/year_end#current-year-earnings",
+    "accounting#retained-earnings",
+    "accounting/reporting/year_end#manual-journal-entry"
+  ],
+  "input_tokens": 2859,
+  "output_tokens": 183,
+  "latency_s": 2.567,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

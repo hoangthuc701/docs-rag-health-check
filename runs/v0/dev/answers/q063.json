@@ -1,0 +1,22 @@
+{
+  "text": "The excerpts do not say whether check and SEPA payments can be mixed in one batch. Vendor batch payments are enabled by turning on Batch Payments in Configuration > Settings [3]. Odoo's SEPA XML export uses PAIN.001.001.09 by default [1]. You can choose a different version in your Bank journal's Outgoing Payments tab, under XML Format [2].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/batch#configuration",
+    "accounting/payments/sepa_payments#export-xml-files",
+    "accounting/payments/sepa_payments#pain-version"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/sepa_payments#export-xml-files",
+    "accounting/payments/sepa_payments#pain-version",
+    "accounting/payments/batch#configuration",
+    "accounting/payments/sepa_payments#processing-sdd-payments",
+    "accounting/payments/sepa_payments"
+  ],
+  "input_tokens": 2219,
+  "output_tokens": 527,
+  "latency_s": 3.757,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

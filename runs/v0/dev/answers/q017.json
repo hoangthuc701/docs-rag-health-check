@@ -1,0 +1,20 @@
+{
+  "text": "The tax reduction is set on the payment term, which must have the Early Discount checkbox enabled [1]. There are three options:\n1. **Always (upon invoice):** The tax is always reduced, whether or not the customer benefits from the discount [1].\n2. **On early payment:** The tax is reduced only if the customer pays early and benefits from the discount [1].\n3. **Never:** The tax is never reduced, and the base is the full amount [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/customer_invoices/cash_discounts#tax-reductions"
+  ],
+  "retrieved_ids": [
+    "accounting/customer_invoices/cash_discounts#tax-reductions",
+    "accounting/customer_invoices/cash_discounts#configuration",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/customer_invoices/cash_discounts#apply-a-cash-discount-to-a-customer-invoice",
+    "accounting/customer_invoices/cash_discounts#payment-reconciliation"
+  ],
+  "input_tokens": 2526,
+  "output_tokens": 308,
+  "latency_s": 2.525,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

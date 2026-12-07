@@ -1,0 +1,21 @@
+{
+  "text": "1. Set up automatic rate updates by going to Accounting > Configuration > Currencies, where you can \"set up manual or automatic currency rate updates\" [2]. The excerpts don't say how often the automatic updates run, so I can't confirm they are daily.\n2. At month end, open Accounting > Review > Unrealized Currencies [1].\n3. Set the report's Date, then click Adjustment Entry and select a Journal, an Expense Account, and an Income Account to calculate and process the unrealized gains and/or losses [1]. Odoo automatically reverses the booking entry on the date set in Reversal Date [1].\n4. After posting, the Adjustment column should show 0.00 [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting/bank/foreign_currency#unrealized-currencies-report"
+  ],
+  "retrieved_ids": [
+    "accounting/bank/foreign_currency#unrealized-currencies-report",
+    "accounting/bank/foreign_currency#configure-currencies",
+    "accounting#multi-currency-environment",
+    "accounting/customer_invoices/cash_discounts#cash-discount-gain-loss-accounts",
+    "accounting#reporting-2"
+  ],
+  "input_tokens": 2188,
+  "output_tokens": 483,
+  "latency_s": 3.351,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

@@ -1,0 +1,20 @@
+{
+  "text": "Yes. Setting a negative number of days in a follow-up level sends a reminder before the invoice due date [1]. The documentation tip states this directly: \"Set a negative number of days to send a reminder before the invoice due date\" [1].",
+  "refused": false,
+  "cited_ids": [
+    "accounting/payments/follow_up#configuration"
+  ],
+  "retrieved_ids": [
+    "accounting/payments/follow_up#configuration",
+    "accounting/payments/follow_up#follow-ups-for-one-customer",
+    "accounting/customer_invoices/payment_terms#configuration",
+    "accounting/payments/follow_up#follow-up-report",
+    "accounting/payments/follow_up#follow-ups-for-all-customers-due-for-action"
+  ],
+  "input_tokens": 2715,
+  "output_tokens": 76,
+  "latency_s": 1.668,
+  "model": "occ/claude-haiku-5-5",
+  "prompt_version": "v0",
+  "bad_citations": []
+}

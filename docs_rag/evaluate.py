@@ -1,0 +1,98 @@
+"""Run a question split through retrieval (and optionally the answer model) and score it.
+
+Answers are cached per run in runs/<run>/<split>/answers/<qid>.json, so a run can
+be re-scored, inspected or resumed without paying for the same call twice.
+"""
+from __future__ import annotations
+
+import json
+import statistics
+from pathlib import Path
+
+from . import answer as answer_mod
+from .providers import Settings
+from .retrieve import Retriever
+from .scoring import Outcome, score, summarize
+
+ROOT = Path(__file__).resolve().parent.parent
+QUESTIONS = ROOT / "data" / "questions"
+RUNS = ROOT / "runs"
+
+
+def load_split(split: str) -> list[dict]:
+    path = QUESTIONS / f"{split}.jsonl"
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8") as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+
+def run(split: str, run_name: str | None, k: int = 5, limit: int | None = None) -> dict:
+    """run_name None = retrieval only (free, no API key needed)."""
+    qs = load_split(split)[:limit]
+    retriever = Retriever()
+    settings = Settings.from_env() if run_name else None
+    out_dir = RUNS / run_name / split if run_name else None
+    if out_dir:
+        (out_dir / "answers").mkdir(parents=True, exist_ok=True)
+
+    outcomes: list[Outcome] = []
+    answers: dict[str, dict] = {}
+    for i, q in enumerate(qs, 1):
+        hits = retriever.search(q["question"], k)
+        retrieved = [h.chunk.id for h in hits]
+        ans = None
+        if out_dir:
+            cache = out_dir / "answers" / f"{q['id']}.json"
+            if cache.exists():
+                ans = json.loads(cache.read_text(encoding="utf-8"))
+            else:
+                ans = answer_mod.answer(settings, q["question"], hits).to_dict()
+                cache.write_text(json.dumps(ans, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                print(f"  [{i}/{len(qs)}] {q['id']} {'REFUSED' if ans['refused'] else 'answered'}"
+                      f" in {ans['latency_s']}s", flush=True)
+            answers[q["id"]] = ans
+        o = score(q, retrieved, ans, k)
+        verdict = out_dir / "judge" / f"{q['id']}.json" if out_dir else None
+        if verdict and verdict.exists():
+            o.correct = json.loads(verdict.read_text(encoding="utf-8"))["verdict"]
+        outcomes.append(o)
+
+    table = summarize(outcomes) if outcomes else {"questions": "0 (no question file yet)"}
+    if answers:
+        lat = [a["latency_s"] for a in answers.values()]
+        tin = sum(a["input_tokens"] for a in answers.values())
+        tout = sum(a["output_tokens"] for a in answers.values())
+        cost = settings.cost(tin, tout)
+        table["model"] = settings.model
+        table["latency p50"] = f"{statistics.median(lat):.2f} s"
+        table["tokens per question (in/out)"] = f"{tin // len(answers)} / {tout // len(answers)}"
+        table["$ per 1k questions"] = f"${cost / len(answers) * 1000:.2f}" if cost is not None else "price not set"
+
+    result = {
+        "split": split, "run": run_name, "k": k, "table": table,
+        "per_question": [{"id": o.qid, "kind": o.kind, "recall": o.recall, "refused": o.refused,
+                          "cited": o.cited, "cited_ok": o.cited_ok, "correct": o.correct,
+                          "failures": o.failures()} for o in outcomes],
+    }
+    if out_dir:
+        (out_dir / "summary.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+                                              encoding="utf-8")
+    return result
+
+
+def print_table(result: dict) -> None:
+    title = f"split={result['split']}  run={result['run'] or '(retrieval only)'}"
+    print(title)
+    print("-" * len(title))
+    width = max(len(k) for k in result["table"])
+    for key, val in result["table"].items():
+        print(f"{key:<{width}}  {val}")
+    fails: dict[str, list[str]] = {}
+    for row in result["per_question"]:
+        for f in row["failures"]:
+            fails.setdefault(f, []).append(row["id"])
+    if fails:
+        print("\nfailures:")
+        for f, ids in sorted(fails.items(), key=lambda kv: -len(kv[1])):
+            print(f"  {f:<20} {len(ids):>3}  {' '.join(ids)}")
